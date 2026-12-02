@@ -24,7 +24,8 @@ The profile uses a custom silver/chrome visual system with project-specific colo
 - `ox/evidence-orbit.svg`: research provenance, platform-specific drafts, revision-bound human approval and the explicit current boundary around external publishing.
 - `zero/simulation-orbit.svg`: conceptual simulation ownership and mission composition, clearly labelled as an architecture/specification project.
 - `engineering-constellation.svg`: a thematic map of independent projects.
-- `projects/*.svg`: linked project cards with distinct accents and explicit maturity labels.
+- `projects/*.svg`: landscape project cards for larger displays.
+- `projects/mobile/*.svg`: compact, portrait project art selected through `<picture>` on narrow screens.
 
 ## Re-rendering D2
 
