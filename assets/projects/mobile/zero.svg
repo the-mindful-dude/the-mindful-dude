@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="670" viewBox="0 0 600 670" role="img" aria-labelledby="t d">
+<title id="t">ZERO — SIMULATION DESIGN</title><desc id="d">Mobile project artwork for ZERO using a dedicated project accent and a condensed icon composition.</desc>
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#0C1017"/><stop offset=".6" stop-color="#191C26"/><stop offset="1" stop-color="#10151D"/></linearGradient>
+<linearGradient id="metal" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#687281"/><stop offset=".23" stop-color="#F1F3F7"/><stop offset=".48" stop-color="#8E98A7"/><stop offset=".7" stop-color="#E3E7EE"/><stop offset="1" stop-color="#73808F"/></linearGradient>
+<linearGradient id="accent" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#F4D7A2"/><stop offset=".5" stop-color="#D5A65E"/><stop offset="1" stop-color="#F4D7A2"/></linearGradient>
+<radialGradient id="glow"><stop stop-color="#D5A65E" stop-opacity=".25"/><stop offset="1" stop-color="#D5A65E" stop-opacity="0"/></radialGradient>
+<pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M28 0H0V28" fill="none" stroke="#CBD4E0" opacity=".055"/></pattern>
+</defs>
+<rect width="600" height="670" rx="24" fill="url(#bg)" stroke="#46505E" stroke-width="2"/>
+<rect width="600" height="670" rx="24" fill="url(#grid)"/>
+<ellipse cx="300" cy="278" rx="240" ry="225" fill="url(#glow)"/>
+<path d="M34 35H566" stroke="url(#metal)" stroke-opacity=".25"/>
+<text x="40" y="78" fill="#AEB8C7" font-family="Arial" font-size="17" font-weight="700" letter-spacing="2.5">SIMULATION DESIGN</text>
+<g transform="translate(300 278)"><circle r="145" fill="none" stroke="#DCE3EC" stroke-opacity=".2"/><ellipse rx="147" ry="66" transform="rotate(-36)" fill="none" stroke="url(#accent)" stroke-width="3"/><ellipse rx="147" ry="66" transform="rotate(45)" fill="none" stroke="url(#metal)" stroke-width="2"/><path d="M0-112L104-52V61L0 120-104 61V-52Z" fill="#191D25" stroke="url(#metal)" stroke-width="3"/><path d="M0-112V0L104-52M0 0L-104-52M0 0V120M0 0L104 61M0 0L-104 61" fill="none" stroke="#E1D0AD" stroke-width="3"/><path d="M0-40L37-19V24L0 45-37 24V-19Z" fill="url(#accent)" stroke="#FFF0CD" stroke-width="2"/><circle r="5" fill="#fff"><animateMotion path="M-145 0C-88-130 88-130 145 0 88 130-88 130-145 0Z" dur="7s" repeatCount="indefinite"/></circle></g>
+<path d="M40 476H560" stroke="#AEB8C7" stroke-opacity=".28"/>
+<text x="40" y="548" fill="url(#metal)" font-family="Arial" font-size="58" font-weight="700" letter-spacing="-1.7">ZERO</text>
+<rect x="42" y="580" width="64" height="4" rx="2" fill="url(#accent)"/>
+<text x="40" y="624" fill="#9CA8B8" font-family="Arial" font-size="15" letter-spacing="1.4">THE MINDFUL DUDE / SELECTED WORK</text>
+</svg>
