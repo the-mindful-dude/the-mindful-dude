@@ -38,12 +38,12 @@ I do not try to force every idea into one framework or product category. The pro
 The projects below are independent explorations, not modules of one product. Each one approaches a different engineering problem.
 
 <p align="center">
-  <a href="https://github.com/neuron-runtime/neuron"><img src="./assets/projects/neuron.svg" width="48%" alt="Neuron — language-agnostic composable runtime with graph execution, pluggable capability runtimes and durable execution." /></a>
-  <a href="https://github.com/the-mindful-dude/ox"><img src="./assets/projects/ox.svg" width="48%" alt="OX — agentic social operations for evidence-backed research, content preparation and human-reviewed publishing." /></a>
-  <a href="https://github.com/the-mindful-dude/simplify"><img src="./assets/projects/simplify.svg" width="48%" alt="simplify.dev — registry-driven reusable software assets, from components and functional blocks to logic, integrations and templates." /></a>
-  <a href="https://github.com/the-mindful-dude/gus"><img src="./assets/projects/gus.svg" width="48%" alt="Gus — AI-assisted Git workflow planning with deterministic validation, approval and controlled repository operations." /></a>
-  <a href="https://github.com/the-mindful-dude/lazarus-cloud"><img src="./assets/projects/lazarus.svg" width="48%" alt="Lazarus — interactive documentation connected to isolated command execution and real, inspectable output." /></a>
-  <a href="https://github.com/the-mindful-dude/zero"><img src="./assets/projects/zero.svg" width="48%" alt="ZERO — a mission-driven simulation platform architecture built around reusable capabilities and offline-first play." /></a>
+  <a href="https://github.com/neuron-runtime/neuron"><picture><source media="(max-width: 720px)" srcset="./assets/projects/mobile/neuron.svg" /><img src="./assets/projects/neuron.svg" width="48%" alt="Neuron — language-agnostic composable runtime with graph execution, pluggable capability runtimes and durable execution." /></picture></a>
+  <a href="https://github.com/the-mindful-dude/ox"><picture><source media="(max-width: 720px)" srcset="./assets/projects/mobile/ox.svg" /><img src="./assets/projects/ox.svg" width="48%" alt="OX — agentic social operations for evidence-backed research, content preparation and human-reviewed publishing." /></picture></a>
+  <a href="https://github.com/the-mindful-dude/simplify"><picture><source media="(max-width: 720px)" srcset="./assets/projects/mobile/simplify.svg" /><img src="./assets/projects/simplify.svg" width="48%" alt="simplify.dev — registry-driven reusable software assets, from components and functional blocks to logic, integrations and templates." /></picture></a>
+  <a href="https://github.com/the-mindful-dude/gus"><picture><source media="(max-width: 720px)" srcset="./assets/projects/mobile/gus.svg" /><img src="./assets/projects/gus.svg" width="48%" alt="Gus — AI-assisted Git workflow planning with deterministic validation, approval and controlled repository operations." /></picture></a>
+  <a href="https://github.com/the-mindful-dude/lazarus-cloud"><picture><source media="(max-width: 720px)" srcset="./assets/projects/mobile/lazarus.svg" /><img src="./assets/projects/lazarus.svg" width="48%" alt="Lazarus — interactive documentation connected to isolated command execution and real, inspectable output." /></picture></a>
+  <a href="https://github.com/the-mindful-dude/zero"><picture><source media="(max-width: 720px)" srcset="./assets/projects/mobile/zero.svg" /><img src="./assets/projects/zero.svg" width="48%" alt="ZERO — a mission-driven simulation platform architecture built around reusable capabilities and offline-first play." /></picture></a>
 </p>
 
 <p align="center">
