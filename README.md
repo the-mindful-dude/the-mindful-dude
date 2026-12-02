@@ -105,7 +105,10 @@ An Assembly's identity—its name and version—belongs in `neuron.config.*`, no
         .bind(dispatch.withParams({
           approved: risk.result.approved,
           reservationId: stock.result.reservationId
-        }))
+        }), {
+          when: risk.result.approved.equals(true),
+          message: "Risk review did not approve the order"
+        })
     )
     .toManifest();
   ```
