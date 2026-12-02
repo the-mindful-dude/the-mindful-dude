@@ -9,6 +9,7 @@ The profile uses a graphite and silver visual language with restrained, project-
 - Project visuals use semantic accents: Neuron violet/ice, OX sea-glass teal, simplify.dev apricot, Gus aged brass, Lazarus mineral teal, ZERO simulation amber, Jaguar muted green.
 - Visuals should depict the product's actual interface, artifact or environment. Avoid generic orbit motifs, decorative signal paths, and animated lines without an explicit semantic meaning.
 - Animation is used only when it communicates an actual state change. The project card illustrations are static and readable at desktop and mobile sizes.
+- Navigation and project actions use larger, high-contrast charcoal/lilac for-the-badge SVG controls so they remain distinct from the README canvas.
 
 ## Assets
 
