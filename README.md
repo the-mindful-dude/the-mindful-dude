@@ -93,11 +93,8 @@ An Assembly's identity—its name and version—belongs in `neuron.config.*`, no
     .paramsSchema<{ order: Order }>()
     .resultSchema<{ reservationId: string }>();
 
-  const fulfilment = Capability("fulfilment.dispatch")
-    .paramsSchema<{
-      approved: boolean;
-      reservationId: string;
-    }>();
+  const dispatch = Capability("fulfil.dispatch")
+    .paramsSchema<{ approved: boolean; reservationId: string }>();
 
   export default Assembly()
     .paramsSchema<{ id: string }>()
@@ -105,7 +102,7 @@ An Assembly's identity—its name and version—belongs in `neuron.config.*`, no
       order.withParams({ id: input.id })
         .bind(risk.withParams({ order: order.result.order }))
         .bind(stock.withParams({ order: order.result.order }))
-        .bind(fulfilment.withParams({
+        .bind(dispatch.withParams({
           approved: risk.result.approved,
           reservationId: stock.result.reservationId
         }))
@@ -116,9 +113,7 @@ An Assembly's identity—its name and version—belongs in `neuron.config.*`, no
   This is an illustrative composition excerpt: `Order` is an application-defined type and the capability names represent an example system. The important detail is the dependency shape. Risk and stock both consume the source result, so those branches can run concurrently. Fulfilment consumes both branch results, so it forms a fan-in join.
 
   <p>
-    <a href="https://github.com/neuron-runtime/neuron/blob/main/docs/GETTING_STARTED.md"><kbd>GETTING STARTED</kbd></a>
-    &nbsp;
-    <a href="https://github.com/neuron-runtime/neuron/blob/main/packages/assembly-sdks/typescript/README.md"><kbd>TYPESCRIPT SDK REFERENCE</kbd></a>
+    <a href="https://github.com/neuron-runtime/neuron"><kbd>OPEN NEURON REPOSITORY</kbd></a>
   </p>
 </details>
 
@@ -166,10 +161,6 @@ Live state transitions are also observable: N.O.R.E. exposes WebSocket event str
 <p align="center">
   <a href="https://github.com/neuron-runtime/neuron"><kbd>NEURON REPOSITORY</kbd></a>
   &nbsp;
-  <a href="https://github.com/neuron-runtime/neuron/blob/main/docs/ARCHITECTURE.md"><kbd>FULL ARCHITECTURE</kbd></a>
-  &nbsp;
-  <a href="https://github.com/neuron-runtime/neuron/blob/main/docs/MODULES.md"><kbd>MODULES &amp; RUNTIMES</kbd></a>
-  &nbsp;
   <a href="./assets/diagrams/neuron-runtime.d2"><kbd>EDITABLE D2 SOURCE</kbd></a>
 </p>
 
@@ -197,16 +188,10 @@ The product model joins several parts of the work:
 
 The architecture deliberately separates the **agent runtime** from the **model gateway**. A run captures the chosen gateway, provider and model in its input snapshot. Vercel AI Gateway and Cloudflare AI Gateway adapters are part of the current integration design; the local demo provider is deterministic and must not be mistaken for live model research.
 
-The current implementation is still early. Workspace/authentication and persisted research/content structures are being built, and RSS/Atom ingestion is part of the working foundation. The demo execution path is not a live research model. External social OAuth, scheduled background execution and real external publishing are not enabled. Publishing remains a separately authorized capability, never an automatic side effect of drafting.
+The current web preview is still early, but its foundation is more than a static mock-up: Better Auth and workspace-scoped source/draft persistence are implemented, and on-demand RSS/Atom ingestion stores feed entries with source URLs and publication metadata. The local demo provider is deterministic; it does not browse or verify claims. General web research, scheduled ingestion, live social OAuth and external publishing remain disabled. Publishing stays a separately authorized capability, never an automatic side effect of drafting.
 
 <p>
   <a href="https://github.com/the-mindful-dude/ox"><kbd>EXPLORE OX</kbd></a>
-  &nbsp;
-  <a href="https://github.com/the-mindful-dude/ox/blob/main/docs/AGENT-RUNTIME.md"><kbd>AGENT RUNTIME</kbd></a>
-  &nbsp;
-  <a href="https://github.com/the-mindful-dude/ox/blob/main/docs/SECURITY.md"><kbd>SECURITY MODEL</kbd></a>
-  &nbsp;
-  <a href="https://github.com/the-mindful-dude/ox/blob/main/docs/DATA-MODEL.md"><kbd>DATA MODEL</kbd></a>
 </p>
 
 ## simplify.dev — reusable software, not just components
@@ -237,10 +222,6 @@ The project is in early development. The current work is establishing the regist
 
 <p>
   <a href="https://github.com/the-mindful-dude/simplify"><kbd>EXPLORE SIMPLIFY.DEV</kbd></a>
-  &nbsp;
-  <a href="https://github.com/the-mindful-dude/simplify/blob/main/docs/architecture/product-scope.md"><kbd>PRODUCT SCOPE</kbd></a>
-  &nbsp;
-  <a href="https://github.com/the-mindful-dude/simplify/blob/main/docs/architecture/ADR-020-cocoa-burnt-apricot-design-system.md"><kbd>DESIGN SYSTEM DECISION</kbd></a>
 </p>
 
 ## Gus — keep the AI out of the mutation path
@@ -290,10 +271,6 @@ Lazarus is early-stage. Its repository contains architecture, contracts, design 
 
 <p>
   <a href="https://github.com/the-mindful-dude/lazarus-cloud"><kbd>EXPLORE LAZARUS</kbd></a>
-  &nbsp;
-  <a href="https://github.com/the-mindful-dude/lazarus-cloud/blob/main/CORE_EXPERIENCE.md"><kbd>INTERACTION DESIGN</kbd></a>
-  &nbsp;
-  <a href="https://github.com/the-mindful-dude/lazarus-cloud/blob/main/docs/architecture.md"><kbd>ARCHITECTURE</kbd></a>
 </p>
 
 ## ZERO — a mission defines an experience, not its own engine
