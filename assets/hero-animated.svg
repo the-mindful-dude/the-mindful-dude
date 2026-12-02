@@ -1,1 +1,58 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="560" viewBox="0 0 1440 560" role="img" aria-labelledby="title desc"><title id="title">The Mindful Dude — Independent Software Engineering</title><desc id="desc">A monochrome editorial engineering identity with a connected systems motif for runtime engineering, tools, systems, and user experience.</desc><defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#090B0E"/><stop offset=".56" stop-color="#10151A"/><stop offset="1" stop-color="#0B1116"/></linearGradient><radialGradient id="glow"><stop stop-color="#456176" stop-opacity=".22"/><stop offset="1" stop-color="#456176" stop-opacity="0"/></radialGradient><pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#A7BAC7" stroke-opacity=".055"/></pattern><linearGradient id="edge"><stop stop-color="#10151A"/><stop offset=".5" stop-color="#7897AC" stop-opacity=".48"/><stop offset="1" stop-color="#10151A"/></linearGradient></defs><rect width="100%" height="100%" rx="22" fill="url(#bg)"/><rect width="100%" height="100%" rx="22" fill="url(#grid)"/><path d="M0 1H1440M0 559H1440" stroke="url(#edge)"/><path d="M36 36h26 M36 36v26 M1404 36h-26 M1404 36v26 M36 524h26 M36 524v-26 M1404 524h-26 M1404 524v-26" fill="none" stroke="#526675" stroke-opacity=".6"/><text x="94" y="100" fill="#9DB8CA" font-family="Arial" font-size="15" font-weight="700" letter-spacing="4">INDEPENDENT SOFTWARE ENGINEERING</text><text x="94" y="192" fill="#F4F1EA" font-family="Arial" font-size="82" font-weight="700" letter-spacing="-4">The Mindful</text><text x="94" y="284" fill="#F4F1EA" font-family="Arial" font-size="82" font-weight="700" letter-spacing="-4">Dude.</text><rect x="96" y="315" width="58" height="3" fill="#A8C6D9"/><text x="94" y="369" fill="#C1C9CE" font-family="Arial" font-size="25">I build systems, tools, and experiences</text><text x="94" y="407" fill="#C1C9CE" font-family="Arial" font-size="25">that make complex ideas usable.</text><text x="94" y="488" fill="#8298A7" font-family="Arial" font-size="13" letter-spacing="3">SYSTEMS / TOOLS / EXECUTION / EXPERIENCE</text><text x="94" y="522" fill="#5E6D78" font-family="Arial" font-size="11" letter-spacing="2">BUILD WITH INTENT. DESIGN FOR THE LONG RUN.</text><g transform="translate(1080 282)"><circle r="196" fill="url(#glow)" opacity=".72"/><circle r="166" fill="none" stroke="#26323D"/><circle r="124" fill="none" stroke="#344654" stroke-dasharray="3 9"/><ellipse rx="166" ry="74" fill="none" stroke="#66849A" opacity=".55" transform="rotate(-31)"/><ellipse rx="166" ry="74" fill="none" stroke="#66849A" opacity=".55" transform="rotate(59)"/><path d="M-166 0C-110-130 110-130 166 0 110 130-110 130-166 0Z" fill="none" stroke="#9CB9CC" stroke-dasharray="6 11" opacity=".6"><animate attributeName="stroke-dashoffset" values="0;-68" dur="16s" repeatCount="indefinite"/></path><circle r="55" fill="#121A21" stroke="#B7D0E0"/><circle r="44" fill="none" stroke="#5F7D93" stroke-dasharray="2 6"/><text y="8" text-anchor="middle" fill="#F4F1EA" font-size="28" font-family="Arial" font-weight="700" letter-spacing="3">TMD</text><g stroke="#0B0E12" stroke-width="6" fill="#D4E2EA"><circle cy="-166" r="12"/><circle cx="166" r="12"/><circle cy="166" r="12"/><circle cx="-166" r="12"/></g><g fill="#DCE7ED" font-family="Arial" font-size="13" font-weight="700" letter-spacing="2"><text y="-194" text-anchor="middle">RUNTIME</text><text x="196" y="5">TOOLS</text><text y="198" text-anchor="middle">EXPERIENCE</text><text x="-196" y="5" text-anchor="end">SYSTEMS</text></g><g fill="none" stroke="#A5C5D9" stroke-width="2"><path d="M0-166V-80M166 0H80M0 166V80M-166 0H-80"/></g><g fill="#C7E0EF"><circle cy="-166" r="4"><animate attributeName="r" values="3;7;3" dur="2.8s" repeatCount="indefinite"/></circle><circle cx="166" r="4"><animate attributeName="r" values="3;7;3" dur="3.4s" begin=".5s" repeatCount="indefinite"/></circle><circle cy="166" r="4"><animate attributeName="r" values="3;7;3" dur="3s" begin="1s" repeatCount="indefinite"/></circle></g><circle r="3" fill="#E4F1F8"><animateMotion path="M-166 0C-110-130 110-130 166 0 110 130-110 130-166 0Z" dur="12s" repeatCount="indefinite"/></circle></g><rect x="-170" width="170" height="2" fill="#A9CFE5" opacity="0"><animate attributeName="x" values="-170;1480" dur="11s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;.26;0" keyTimes="0;.1;1" dur="11s" repeatCount="indefinite"/></rect></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="650" viewBox="0 0 1600 650" role="img" aria-labelledby="t d">
+<title id="t">The Mindful Dude — Independent engineering</title><desc id="d">A dark editorial engineering identity in animated silver chrome with a restrained violet signal, orbiting network paths and a custom central monogram.</desc>
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#08090E"/><stop offset=".48" stop-color="#12141D"/><stop offset="1" stop-color="#090B11"/></linearGradient>
+  <linearGradient id="chrome" x1="0%" y1="0%" x2="100%" y2="0%" gradientUnits="objectBoundingBox">
+    <stop offset="0" stop-color="#505762"/><stop offset=".16" stop-color="#E8ECF2"/><stop offset=".27" stop-color="#929AA7"/><stop offset=".42" stop-color="#FAFCFF"/><stop offset=".53" stop-color="#77818F"/><stop offset=".68" stop-color="#DDE1E8"/><stop offset=".82" stop-color="#717985"/><stop offset="1" stop-color="#C7CDD6"/>
+    <animateTransform attributeName="gradientTransform" type="translate" values="-1 0;1 0;-1 0" dur="10s" repeatCount="indefinite"/>
+  </linearGradient>
+  <linearGradient id="silverLine" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#F4F6FA" stop-opacity=".9"/><stop offset=".33" stop-color="#87919F" stop-opacity=".3"/><stop offset=".65" stop-color="#E4E8EF" stop-opacity=".8"/><stop offset="1" stop-color="#9CA5B1" stop-opacity=".2"/></linearGradient>
+  <linearGradient id="violet" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#D7C4FF"/><stop offset=".48" stop-color="#9A75F6"/><stop offset="1" stop-color="#6041B8"/></linearGradient>
+  <radialGradient id="purpleGlow"><stop stop-color="#8D62F2" stop-opacity=".30"/><stop offset=".55" stop-color="#6846BA" stop-opacity=".11"/><stop offset="1" stop-color="#6846BA" stop-opacity="0"/></radialGradient>
+  <radialGradient id="silverGlow"><stop stop-color="#E9EEF5" stop-opacity=".19"/><stop offset="1" stop-color="#D9E0EA" stop-opacity="0"/></radialGradient>
+  <pattern id="grid" width="44" height="44" patternUnits="userSpaceOnUse"><path d="M44 0H0V44" fill="none" stroke="#BAC3D0" stroke-opacity=".055" stroke-width="1"/></pattern>
+  <filter id="blur"><feGaussianBlur stdDeviation="22"/></filter>
+  <filter id="glow"><feGaussianBlur stdDeviation="5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  <filter id="soft"><feGaussianBlur stdDeviation="2.5"/></filter>
+</defs>
+<rect width="1600" height="650" rx="28" fill="url(#bg)"/>
+<rect width="1600" height="650" rx="28" fill="url(#grid)"/>
+<ellipse cx="1210" cy="320" rx="430" ry="340" fill="url(#purpleGlow)"/>
+<ellipse cx="1100" cy="250" rx="260" ry="260" fill="url(#silverGlow)"/>
+<path d="M0 1H1600M0 649H1600" stroke="url(#silverLine)" stroke-opacity=".48"/>
+<path d="M42 42h42M42 42v42M1558 42h-42M1558 42v42M42 608h42M42 608v-42M1558 608h-42M1558 608v-42" fill="none" stroke="#A9B3C2" stroke-opacity=".48"/>
+<path d="M70 490H900" stroke="#B9C1CC" stroke-opacity=".14"/>
+<text x="96" y="104" fill="#A8B1BF" font-family="Arial,Helvetica,sans-serif" font-size="14" font-weight="700" letter-spacing="4">INDEPENDENT SOFTWARE ENGINEERING</text>
+<text x="92" y="220" fill="url(#chrome)" font-family="Arial,Helvetica,sans-serif" font-size="92" font-weight="700" letter-spacing="-5">The Mindful</text>
+<text x="92" y="322" fill="url(#chrome)" font-family="Arial,Helvetica,sans-serif" font-size="92" font-weight="700" letter-spacing="-5">Dude.</text>
+<rect x="96" y="359" width="76" height="4" rx="2" fill="url(#violet)"/>
+<text x="96" y="414" fill="#E0E4EB" font-family="Arial,Helvetica,sans-serif" font-size="27">I build systems, tools, and experiences</text>
+<text x="96" y="454" fill="#A9B2BF" font-family="Arial,Helvetica,sans-serif" font-size="27">that make complex ideas usable.</text>
+<text x="96" y="534" fill="#8993A2" font-family="Arial,Helvetica,sans-serif" font-size="12" font-weight="700" letter-spacing="3">RUNTIME  /  AGENTS  /  DEVELOPER TOOLS  /  EXPERIENCE</text>
+<g transform="translate(1195 320)">
+  <circle r="223" fill="none" stroke="#AEB7C5" stroke-opacity=".11"/>
+  <circle r="183" fill="none" stroke="#AEB7C5" stroke-opacity=".15" stroke-dasharray="2 9"/>
+  <ellipse rx="220" ry="97" transform="rotate(-34)" fill="none" stroke="url(#silverLine)" stroke-opacity=".52" stroke-width="1.4"/>
+  <ellipse rx="220" ry="97" transform="rotate(40)" fill="none" stroke="url(#silverLine)" stroke-opacity=".42" stroke-width="1.4"/>
+  <ellipse rx="148" ry="219" transform="rotate(72)" fill="none" stroke="#A28AF0" stroke-opacity=".45" stroke-width="1.2"/>
+  <path d="M-225 0C-132-160 132-160 225 0 132 160-132 160-225 0Z" fill="none" stroke="url(#chrome)" stroke-width="1.8" stroke-dasharray="6 11" opacity=".7">
+    <animate attributeName="stroke-dashoffset" values="0;-68;0" dur="18s" repeatCount="indefinite"/>
+  </path>
+  <circle r="96" fill="#11141C" stroke="url(#chrome)" stroke-width="1.8"/>
+  <circle r="82" fill="none" stroke="#A68BF8" stroke-opacity=".58" stroke-dasharray="2 7"/>
+  <path d="M-47-34C-13-62 23-52 46-25M-48 0C-15-25 20-16 48 9M-42 36C-10 10 22 20 42 45" fill="none" stroke="url(#chrome)" stroke-width="7" stroke-linecap="round" opacity=".94"/>
+  <circle cx="-48" cy="-34" r="6" fill="#CBB8FF"/><circle cx="46" cy="-25" r="6" fill="#E8EDF4"/>
+  <circle cx="-48" cy="0" r="5" fill="#E8EDF4"/><circle cx="48" cy="9" r="5" fill="#B69CFB"/>
+  <circle cx="-42" cy="36" r="5" fill="#B69CFB"/><circle cx="42" cy="45" r="5" fill="#E8EDF4"/>
+  <g fill="#E9EDF4" stroke="#141820" stroke-width="4">
+    <circle cx="0" cy="-220" r="9"/><circle cx="220" cy="0" r="9"/><circle cx="0" cy="220" r="9"/><circle cx="-220" cy="0" r="9"/>
+  </g>
+  <g fill="#BDB0F6" filter="url(#glow)"><circle cx="0" cy="-220" r="3"><animate attributeName="r" values="2;6;2" dur="3s" repeatCount="indefinite"/></circle><circle cx="220" cy="0" r="3"><animate attributeName="r" values="2;6;2" begin=".8s" dur="3s" repeatCount="indefinite"/></circle></g>
+  <circle r="4" fill="#F5F6F9"><animateMotion path="M-225 0C-132-160 132-160 225 0 132 160-132 160-225 0Z" dur="11s" repeatCount="indefinite"/></circle>
+  <text x="0" y="-257" text-anchor="middle" fill="#BFC7D2" font-family="Arial" font-size="11" font-weight="700" letter-spacing="2">SYSTEMS</text>
+  <text x="258" y="4" fill="#BFC7D2" font-family="Arial" font-size="11" font-weight="700" letter-spacing="2">TOOLS</text>
+  <text x="0" y="264" text-anchor="middle" fill="#BFC7D2" font-family="Arial" font-size="11" font-weight="700" letter-spacing="2">EXECUTION</text>
+  <text x="-258" y="4" text-anchor="end" fill="#BFC7D2" font-family="Arial" font-size="11" font-weight="700" letter-spacing="2">EXPERIENCE</text>
+</g>
+<g opacity=".55"><path d="M970 90C1040 40 1150 40 1210 68" fill="none" stroke="#A18AF0" stroke-width="1"/><circle cx="970" cy="90" r="3" fill="#C5B3FF"/><circle cx="1210" cy="68" r="3" fill="#E4E9F1"/></g>
+</svg>
