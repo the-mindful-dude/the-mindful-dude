@@ -190,7 +190,7 @@ The product model joins several parts of the work:
 - **Human review:** a draft revision is immutable once recorded for review. Approval is tied to that revision/hash; editing the content invalidates the previous approval.
 - **Workspace boundaries:** users, sources, accounts, drafts, runs and preferences are workspace-scoped. The server must enforce the boundary independently of what tools are visible to the agent.
 
-The architecture deliberately separates the **agent runtime** from the **model gateway**. A run captures the chosen gateway, provider and model in its input snapshot. Vercel AI Gateway and Cloudflare AI Gateway adapters are part of the current integration design; the local demo provider is deterministic and must not be mistaken for live model research.
+The architecture deliberately separates the **agent runtime** from the **model gateway**. A run captures the chosen gateway, provider and model in its input snapshot. The provider boundary is designed to accommodate gateways such as Vercel AI Gateway and Cloudflare AI Gateway; the local demo provider is deterministic and must not be mistaken for live model research.
 
 The current web preview is still early, but its foundation is more than a static mock-up: Better Auth and workspace-scoped source/draft persistence are implemented, and on-demand RSS/Atom ingestion stores feed entries with source URLs and publication metadata. The local demo provider is deterministic; it does not browse or verify claims. General web research, scheduled ingestion, live social OAuth and external publishing remain disabled. Publishing stays a separately authorized capability, never an automatic side effect of drafting.
 
@@ -317,6 +317,10 @@ Across these projects, I keep returning to a few principles.
   <img src="./assets/engineering-constellation.svg" width="100%" alt="An engineering constellation linking Neuron, OX, simplify.dev, Gus, Lazarus and ZERO as independent projects around a shared practice. The links are conceptual, not claims of technical integration." />
 </p>
 
+<p align="center">
+  <a href="./assets/diagrams/project-constellation.d2"><kbd>OPEN EDITABLE D2 CONSTELLATION ↗</kbd></a>
+</p>
+
 ### Boundaries should have consequences
 
 A boundary is useful when it prevents one part of a system from reaching into another part's responsibilities. It should be reflected in interfaces, dependency direction, data ownership and tests—not only in folder names.
@@ -342,7 +346,7 @@ A diagram can explain an architecture, but it cannot prove that the architecture
 Not every project is a current focus. Jaguar is an earlier independent experiment in local-first development orchestration: a .NET platform with an Avalonia desktop surface, a visual node-based workflow editor, shared core logic, an API and a CLI. It explored AI-assisted planning and local execution before the newer projects took shape.
 
 <p align="center">
-  <a href="https://github.com/the-mindful-dude/Jaguar"><img src="./assets/projects/jaguar.svg" width="62%" alt="Jaguar — an earlier local-first visual development orchestration experiment built with .NET and Avalonia." /></a>
+  <a href="https://github.com/the-mindful-dude/Jaguar"><picture><source media="(max-width: 720px)" srcset="./assets/projects/mobile/jaguar.svg" /><img src="./assets/projects/jaguar.svg" width="62%" alt="Jaguar — an earlier local-first visual development orchestration experiment built with .NET and Avalonia." /></picture></a>
 </p>
 
 <p align="center">
