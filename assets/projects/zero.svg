@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="390" viewBox="0 0 900 390" role="img" aria-labelledby="t d">
+<title id="t">ZERO — A mission defines an experience, not an engine.</title><desc id="d">A modular 3D mission-platform architecture built around reusable simulation capabilities and player-owned identity.</desc>
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#0E1118"/><stop offset=".55" stop-color="#171B24"/><stop offset="1" stop-color="#10141C"/></linearGradient>
+<linearGradient id="metal" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#687281"/><stop offset=".24" stop-color="#F1F3F7"/><stop offset=".42" stop-color="#909AA8"/><stop offset=".7" stop-color="#E4E8EF"/><stop offset="1" stop-color="#778291"/></linearGradient>
+<linearGradient id="accent" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#F4D7A2"/><stop offset=".52" stop-color="#D5A65E"/><stop offset="1" stop-color="#F4D7A2"/></linearGradient>
+<radialGradient id="accentGlow"><stop stop-color="#D5A65E" stop-opacity=".24"/><stop offset="1" stop-color="#D5A65E" stop-opacity="0"/></radialGradient>
+<pattern id="p" width="22" height="22" patternUnits="userSpaceOnUse"><path d="M22 0H0V22" fill="none" stroke="#BCC7D4" opacity=".045"/></pattern>
+</defs>
+<rect width="900" height="390" rx="19" fill="url(#bg)" stroke="#485260" stroke-opacity=".78"/>
+<rect width="900" height="390" rx="19" fill="url(#p)"/>
+<path d="M28 29h50" stroke="url(#accent)" stroke-width="3" stroke-linecap="round"/>
+<text x="34" y="61" fill="#9BA7B6" font-family="Arial" font-size="10" font-weight="700" letter-spacing="2.5">SIMULATION PLATFORM</text>
+<text x="34" y="119" fill="url(#metal)" font-family="Arial" font-size="42" font-weight="700" letter-spacing="-1.3">ZERO</text>
+<text x="36" y="148" fill="#F4D7A2" font-family="Arial" font-size="13" font-weight="700" letter-spacing=".8">A MISSION DEFINES AN EXPERIENCE, NOT AN ENGINE.</text>
+<text x="36" y="197" fill="#D0D6DF" font-family="Arial" font-size="15">A modular 3D mission-platform architecture built around</text>
+<text x="36" y="221" fill="#AEB8C5" font-family="Arial" font-size="15">reusable simulation capabilities and player-owned identity.</text>
+<path d="M36 266H475" stroke="#788391" stroke-opacity=".35"/>
+<circle cx="44" cy="299" r="4" fill="#C5A7FF"/>
+<text x="58" y="303" fill="#B9C3CE" font-family="Arial" font-size="11" font-weight="700" letter-spacing="1.1">ARCHITECTURE / SPECIFICATION STAGE</text>
+<text x="36" y="351" fill="#788492" font-family="Arial" font-size="9" font-weight="700" letter-spacing="1.6">THE MINDFUL DUDE  /  SELECTED WORK</text>
+<path d="M504 20V370" stroke="#64707E" stroke-opacity=".25"/>
+<circle cx="700" cy="195" r="158" fill="none" stroke="#C7CFDA" stroke-opacity=".09" stroke-dasharray="2 9"/>
+<g transform="translate(700 195)"><circle r="132" fill="url(#accentGlow)"/><ellipse rx="132" ry="48" fill="none" stroke="#D9DDE4" stroke-opacity=".42" transform="rotate(-26)"/><ellipse rx="130" ry="50" fill="none" stroke="url(#accent)" stroke-opacity=".76" transform="rotate(52)"/><path d="M0-82L72-41V43L0 84-72 43V-41Z" fill="#171D26" stroke="#AAB5C3" stroke-width="1.8"/><path d="M0-82V0L72-41M0 0L-72-41M0 0V84M0 0L72 43M0 0L-72 43" stroke="#AFC2D3" stroke-width="1.6" opacity=".8"/><path d="M0-22L20-11V12L0 23-20 12V-11Z" fill="url(#accent)" stroke="#F0D9AD"/><circle cx="-111" cy="15" r="9" fill="#E5EAF1"/><circle cx="109" cy="-23" r="9" fill="#E5EAF1"/><circle r="4" fill="#fff"><animateMotion path="M-111 15C-70-86 73-104 109-23" dur="4.4s" repeatCount="indefinite"/></circle><text x="0" y="119" fill="#E8DFCE" font-size="9" font-weight="700" letter-spacing="2" text-anchor="middle" font-family="Arial">MISSION / SIMULATION</text></g>
+<path d="M845 28h26v26" fill="none" stroke="#D5A65E" stroke-width="1.5" stroke-opacity=".8"/>
+<path d="M845 362h26v-26" fill="none" stroke="#DCE2EA" stroke-width="1.5" stroke-opacity=".42"/>
+</svg>
