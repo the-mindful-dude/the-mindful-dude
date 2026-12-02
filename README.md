@@ -199,7 +199,7 @@ These are active areas of exploration, not claims that every question has alread
 
 </details>
 
-## A few convictions
+## Engineering principles
 
 <table>
   <tr>
