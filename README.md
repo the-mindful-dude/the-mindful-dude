@@ -1,245 +1,383 @@
 <picture>
   <source media="(max-width: 720px)" srcset="./assets/hero-mobile.svg" />
   <source media="(prefers-reduced-motion: reduce)" srcset="./assets/hero-static.svg" />
-  <img src="./assets/hero-animated.svg" alt="The Mindful Dude — independent software engineering across systems, tools, execution, and experience." width="100%" />
+  <img src="./assets/hero-animated.svg" width="100%" alt="The Mindful Dude — independent software engineering across runtimes, agents, developer tools and interactive experiences." />
 </picture>
 
 <p align="center">
-  <a href="#selected-work">SELECTED WORK</a>
-  &nbsp; · &nbsp;
-  <a href="#the-work-behind-the-work">THE WORK</a>
-  &nbsp; · &nbsp;
-  <a href="#engineering-principles">PRINCIPLES</a>
-  &nbsp; · &nbsp;
-  <a href="#current-explorations">EXPLORATIONS</a>
-  &nbsp; · &nbsp;
-  <a href="#connect">CONNECT</a>
+  <a href="#selected-work"><kbd>SELECTED WORK ↘</kbd></a>
+  &nbsp;
+  <a href="#inside-neuron"><kbd>NEURON / DEEP DIVE</kbd></a>
+  &nbsp;
+  <a href="#engineering-practice"><kbd>ENGINEERING PRACTICE</kbd></a>
+  &nbsp;
+  <a href="#earlier-explorations"><kbd>EARLIER WORK</kbd></a>
+  &nbsp;
+  <a href="#connect"><kbd>CONNECT</kbd></a>
 </p>
 
 <p align="center">
-  <sub>SOFTWARE ENGINEERING &nbsp; / &nbsp; SYSTEMS DESIGN &nbsp; / &nbsp; DEVELOPER EXPERIENCE &nbsp; / &nbsp; PRODUCT THINKING</sub>
+  <sub>RUNTIME ENGINEERING&nbsp; / &nbsp;AGENTIC SYSTEMS&nbsp; / &nbsp;DEVELOPER EXPERIENCE&nbsp; / &nbsp;PRODUCT DESIGN</sub>
 </p>
 
 ---
 
-<table>
-  <tr>
-    <td width="61%" valign="top">
-      <h2>Software should make difficult things feel understandable.</h2>
-      <p>I am an independent software engineer who builds systems, developer tools, and interactive experiences. I move between the underlying machinery and the surfaces people use: runtimes and execution models, automation and orchestration, reusable software, and products that make technical ideas approachable.</p>
-      <p>I am interested in the parts that make software hold together: clear boundaries, explicit contracts, useful abstractions, observable behaviour, and thoughtful interfaces. I would rather understand the problem and choose the right shape for it than force every idea into one stack or pattern.</p>
-    </td>
-    <td width="39%" valign="top">
-      <p><strong>THE ENGINEERING LENS</strong></p>
-      <p><strong>01 — Understand</strong><br />Start with the actual problem, not the fashionable solution.</p>
-      <p><strong>02 — Separate</strong><br />Give responsibilities and execution boundaries a clear home.</p>
-      <p><strong>03 — Connect</strong><br />Compose independent parts through explicit contracts.</p>
-      <p><strong>04 — Verify</strong><br />Prefer real behaviour and observable evidence over assumptions.</p>
-    </td>
-  </tr>
-</table>
+## The work, and the thinking behind it
+
+I build software across the layers that make a product work: the runtime underneath it, the tools that help people create it, the systems that coordinate work, and the interface through which someone understands and uses it.
+
+A recurring question runs through my projects: **how can a complicated system become easier to reason about without hiding the important parts?**
+
+That question leads me to explicit contracts, small and well-owned modules, observable execution, useful abstractions and interfaces that respect the work happening behind them. I am interested in software that can be inspected, composed, adapted and trusted—not simply made to look finished.
+
+I do not try to force every idea into one framework or product category. The problem should determine the shape of the system.
 
 ## Selected work
 
-A few independent projects, each exploring a different part of building useful software.
-
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://github.com/neuron-runtime/neuron">
-        <img src="./assets/projects/neuron.svg" width="100%" alt="Neuron — a composable software runtime for capabilities, assemblies, and execution." />
-      </a>
-      <p align="center"><a href="https://github.com/neuron-runtime/neuron">REPOSITORY</a> &nbsp; · &nbsp; <a href="https://github.com/neuron-runtime/.github">ORGANIZATION</a></p>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://github.com/the-mindful-dude/simplify">
-        <img src="./assets/projects/simplify.svg" width="100%" alt="simplify.dev — a registry-driven platform for reusable UI, blocks, logic, integrations, recipes, and templates." />
-      </a>
-      <p align="center"><a href="https://github.com/the-mindful-dude/simplify">REPOSITORY</a></p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://github.com/the-mindful-dude/gus">
-        <img src="./assets/projects/gus.svg" width="100%" alt="Gus — AI-assisted Git workflow planning with approval-aware repository operations." />
-      </a>
-      <p align="center"><a href="https://github.com/the-mindful-dude/gus">REPOSITORY</a></p>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://github.com/the-mindful-dude/lazarus-cloud">
-        <img src="./assets/projects/lazarus.svg" width="100%" alt="Lazarus — interactive documentation connected to real command execution in isolated environments." />
-      </a>
-      <p align="center"><a href="https://github.com/the-mindful-dude/lazarus-cloud">REPOSITORY</a></p>
-    </td>
-  </tr>
-</table>
-
-### What each project is exploring
-
-<table>
-  <tr>
-    <td width="25%" valign="top">
-      <strong>NEURON</strong><br />
-      <sub>RUNTIME ENGINEERING</sub>
-      <p>A runtime for composing software from independent capabilities. Assemblies describe relationships and conditions; the runtime handles scheduling and execution without owning each capability's business logic.</p>
-      <p><a href="https://github.com/neuron-runtime/neuron#readme">Architecture and quick start →</a></p>
-    </td>
-    <td width="25%" valign="top">
-      <strong>SIMPLIFY.DEV</strong><br />
-      <sub>REUSABLE SOFTWARE</sub>
-      <p>A registry-driven developer platform for discovering, installing, customizing, and connecting UI components, functional blocks, logic, integrations, recipes, and templates.</p>
-      <p><a href="https://github.com/the-mindful-dude/simplify#readme">Project direction →</a></p>
-    </td>
-    <td width="25%" valign="top">
-      <strong>GUS</strong><br />
-      <sub>WORKFLOW AUTOMATION</sub>
-      <p>An AI-assisted Git workflow tool that inspects changes, proposes a structured plan, applies approval rules, and performs only the approved repository operations. It is not a coding agent.</p>
-      <p><a href="https://github.com/the-mindful-dude/gus#readme">CLI and workflow →</a></p>
-    </td>
-    <td width="25%" valign="top">
-      <strong>LAZARUS</strong><br />
-      <sub>INTERACTIVE DOCUMENTATION</sub>
-      <p>An exploration of documentation that connects explanations to real commands, isolated execution environments, and inspectable output. Its public repository describes an early, phased implementation.</p>
-      <p><a href="https://github.com/the-mindful-dude/lazarus-cloud#readme">Architecture and design commitments →</a></p>
-    </td>
-  </tr>
-</table>
-
-## The work behind the work
-
-These projects are not one product split into four repositories. They address different problems, connected by a shared interest in making software more composable, more understandable, and more deliberate.
+The projects below are independent explorations, not modules of one product. Each one approaches a different engineering problem.
 
 <p align="center">
-  <img src="./assets/engineering-map.svg" width="100%" alt="A conceptual map connecting Neuron runtime engineering, simplify.dev reusable software, Gus engineering automation, and Lazarus interactive documentation around a shared engineering practice." />
+  <a href="https://github.com/neuron-runtime/neuron"><img src="./assets/projects/neuron.svg" width="48%" alt="Neuron — language-agnostic composable runtime with graph execution, pluggable capability runtimes and durable execution." /></a>
+  <a href="https://github.com/the-mindful-dude/ox"><img src="./assets/projects/ox.svg" width="48%" alt="OX — agentic social operations for evidence-backed research, content preparation and human-reviewed publishing." /></a>
+  <a href="https://github.com/the-mindful-dude/simplify"><img src="./assets/projects/simplify.svg" width="48%" alt="simplify.dev — registry-driven reusable software assets, from components and functional blocks to logic, integrations and templates." /></a>
+  <a href="https://github.com/the-mindful-dude/gus"><img src="./assets/projects/gus.svg" width="48%" alt="Gus — AI-assisted Git workflow planning with deterministic validation, approval and controlled repository operations." /></a>
+  <a href="https://github.com/the-mindful-dude/lazarus-cloud"><img src="./assets/projects/lazarus.svg" width="48%" alt="Lazarus — interactive documentation connected to isolated command execution and real, inspectable output." /></a>
+  <a href="https://github.com/the-mindful-dude/zero"><img src="./assets/projects/zero.svg" width="48%" alt="ZERO — a mission-driven simulation platform architecture built around reusable capabilities and offline-first play." /></a>
 </p>
 
 <p align="center">
-  <sub>CONCEPTUAL MAP OF SELECTED PROJECTS · IT DOES NOT IMPLY THAT THE PROJECTS ARE TECHNICALLY INTEGRATED</sub>
+  <sub>Each project has its own purpose, architecture and maturity. The repository documentation is the source of truth for implementation detail.</sub>
 </p>
+
+## Inside Neuron
+
+Neuron is the project that most directly explores my interest in runtime architecture.
+
+It is a language-agnostic runtime for composing and operating software from executable capabilities. An **Assembly** defines the capabilities in a system and the relationships between them. A **Capability** declares a contract. A **Capability Runtime** supplies the machinery that executes it. The runtime can schedule and connect those capabilities without needing to understand their business logic.
+
+That distinction is fundamental: composition describes what connects; capability implementations decide what the work means; runtime providers decide how the work is hosted.
+
+### A system, not a linear workflow
+
+<p align="center">
+  <img src="./assets/neuron/runtime-theatre.svg" width="100%" alt="Neuron execution theatre: a TypeScript Assembly SDK excerpt defines typed capabilities; a graph fans out from a source into parallel risk and inventory branches, joins at a guarded fulfilment operation and detaches an audit child. Below, build and module resolution lead to the N.O.R.E. runtime, provider execution, persisted dispatch intents, CAS leases, signal and timer waits, recovery and at-least-once resumption." />
+</p>
+
+The visual above brings several parts of Neuron together. It is a conceptual walkthrough of the documented execution model, not a claim that every example capability shown is shipped as a built-in.
+
+### Author an Assembly in TypeScript
+
+The TypeScript authoring surface is `@neuronruntime/sdk`. Its job is to describe the composition and produce the canonical Assembly manifest. YAML is also a first-class authoring surface; another language can participate by producing that same manifest.
+
+The TypeScript SDK is the **Assembly authoring SDK**. It is distinct from a capability executor SDK. Neuron currently ships executor SDKs for Go and .NET; there is no TypeScript capability executor SDK.
+
+An Assembly's identity—its name and version—belongs in `neuron.config.*`, not in the composition source. Result references express dependencies, so the compiler can derive the execution graph from the data that one capability needs from another.
 
 <details>
-  <summary><strong>Open the editable D2 source</strong></summary>
+  <summary><strong>Open the TypeScript Assembly SDK walkthrough</strong></summary>
 
-  The map is also maintained as a text-based D2 diagram so its nodes and relationships can be revised without manually moving shapes. The committed SVG is a custom-rendered version for reliable README display.
+  A typical project begins with `neuron.config.json`, an `assembly.ts` entry point and the SDK dependency. The assembly declares typed inputs and results, then composes capabilities by referencing the results they consume.
 
-  [View the D2 source](./assets/diagrams/engineering-ecosystem.d2) · [D2 documentation](https://d2lang.com/)
+  ```ts
+  import { Assembly, Capability } from "@neuronruntime/sdk";
+
+  const order = Capability("order.source")
+    .paramsSchema<{ id: string }>()
+    .resultSchema<{ order: Order }>();
+
+  const risk = Capability("risk.review")
+    .paramsSchema<{ order: Order }>()
+    .resultSchema<{ approved: boolean }>();
+
+  const stock = Capability("stock.reserve")
+    .paramsSchema<{ order: Order }>()
+    .resultSchema<{ reservationId: string }>();
+
+  const fulfilment = Capability("fulfilment.dispatch")
+    .paramsSchema<{
+      approved: boolean;
+      reservationId: string;
+    }>();
+
+  export default Assembly()
+    .paramsSchema<{ id: string }>()
+    .withParams((input) =>
+      order.withParams({ id: input.id })
+        .bind(risk.withParams({ order: order.result.order }))
+        .bind(stock.withParams({ order: order.result.order }))
+        .bind(fulfilment.withParams({
+          approved: risk.result.approved,
+          reservationId: stock.result.reservationId
+        }))
+    )
+    .toManifest();
+  ```
+
+  This is an illustrative composition excerpt: `Order` is an application-defined type and the capability names represent an example system. The important detail is the dependency shape. Risk and stock both consume the source result, so those branches can run concurrently. Fulfilment consumes both branch results, so it forms a fan-in join.
+
+  <p>
+    <a href="https://github.com/neuron-runtime/neuron/blob/main/docs/GETTING_STARTED.md"><kbd>GETTING STARTED</kbd></a>
+    &nbsp;
+    <a href="https://github.com/neuron-runtime/neuron/blob/main/packages/assembly-sdks/typescript/README.md"><kbd>TYPESCRIPT SDK REFERENCE</kbd></a>
+  </p>
 </details>
 
-## Neuron, a little closer
+### What the runtime actually does
 
-Neuron is the clearest example of my interest in separating composition from execution. An assembly describes which capabilities exist and how they relate; the runtime is responsible for executing that description through explicit capability contracts.
+An Assembly is more expressive than a sequence of tasks:
+
+- **Derived fan-out:** independent capabilities that reference the same result become parallel branches. No separate `Parallel()` helper is required.
+- **Fan-in joins:** a capability can consume results from multiple upstream capabilities. The runtime waits for the required inputs before scheduling the join.
+- **Conditional bindings:** a binding can carry a CEL condition and a diagnostic message. The compiler preserves the condition; the runtime evaluates it as part of execution.
+- **Detached execution:** a capability can use `execution.mode: "detach"`. It and its downstream scope become a separately tracked child execution that may outlive the parent. The parent does not wait for that child to finish.
+- **Timeouts and retries:** capability runtime configuration can bound an invocation and define fixed or exponential backoff. Runtime policy remains separate from the business input sent to a capability.
+
+The system therefore models relationships and execution semantics, not just a diagram that happens to run from left to right.
+
+### Capability hosting is a separate boundary
+
+Neuron keeps the logical capability independent from the process that executes it. The runtime resolves a declared capability-runtime artifact, verifies and installs it, then freezes its exact identity into the registered Assembly.
+
+There are two first-class external hosting boundaries:
+
+- **Process runtime:** long-lived worker processes use the `neuron/capability-runtime-v1` gRPC protocol over a Unix domain socket. N.O.R.E. owns worker startup, handshake, health checks, worker reuse, cancellation, deadlines, shutdown and restart.
+- **WebAssembly runtime:** `wasm32-wasi` modules run through the embedded wazero runtime. The JSON-over-stdio protocol keeps the module boundary language-neutral; each invocation receives a fresh module instance while compiled modules can be cached and reused.
+
+Neuron also provides in-process built-ins: `neuron:core:set`, `neuron:core:http`, `neuron:core:command` and `neuron:core:filesystem`. These are not generic escape hatches. The HTTP runtime applies address and redirect protections; command execution passes an executable and arguments separately rather than invoking a shell, confines the working directory and environment, and terminates the process group on cancellation; filesystem access is read-only and root-confined.
+
+The runtime boundary is a protocol and a lifecycle contract—not a commitment to one implementation language.
+
+### Durability is part of execution semantics
+
+N.O.R.E. distinguishes execution history from the ability to resume unfinished work. Its deployment-level durability policy has three modes:
+
+- **None:** no execution or event history is retained beyond live in-memory observation.
+- **History:** history is retained for inspection, but unfinished work is not resumed after restore. This is the default.
+- **Durable:** execution transitions and dispatch intent are persisted transactionally; unfinished work can be restored and resumed from its last committed state. This mode requires a transactional storage backend.
+
+The durable path is more than saving a snapshot. When work becomes ready, the engine records a dispatch intent. Consumers claim work through a compare-and-swap operation with an owner and lease expiry. The instance-scoped reconciler publishes ready work; failed publication leaves the intent discoverable for another pass.
+
+A capability may suspend on a **signal** or **timer** rather than complete. The wait, deadline and delivery metadata are persisted. A signal delivery has a caller-supplied `deliveryId` that acts as an idempotency key; replaying the same delivery does not create another transition, while reusing the identifier with a different payload is rejected. Durable instances poll due timers and deadlines and reconcile ready dispatch intents. On recovery, Neuron restores the pinned Assembly artifact, completed work, joins, detached executions and outstanding waits.
+
+A resumed or retried call receives a **new attempt ID** while retaining the **logical operation ID**. Capability implementations must deduplicate side effects using the logical operation ID together with the delivery ID—not the attempt ID. This is an **at-least-once dispatch guarantee**, not a promise of exactly-once external effects.
+
+Live state transitions are also observable: N.O.R.E. exposes WebSocket event streaming and an SSE alternative, with persisted event history used to reconcile gaps between live delivery and asynchronous persistence.
 
 <p align="center">
-  <img src="./assets/neuron-architecture.svg" width="100%" alt="Neuron architecture: authoring surfaces produce an assembly manifest, build compiles it and freezes dependencies, and the project runtime executes through process or WebAssembly boundaries. A durable operation may suspend on a signal or timer and resume with a fresh attempt ID while retaining its logical operation identity." />
+  <a href="https://github.com/neuron-runtime/neuron"><kbd>NEURON REPOSITORY</kbd></a>
+  &nbsp;
+  <a href="https://github.com/neuron-runtime/neuron/blob/main/docs/ARCHITECTURE.md"><kbd>FULL ARCHITECTURE</kbd></a>
+  &nbsp;
+  <a href="https://github.com/neuron-runtime/neuron/blob/main/docs/MODULES.md"><kbd>MODULES &amp; RUNTIMES</kbd></a>
+  &nbsp;
+  <a href="./assets/diagrams/neuron-runtime.d2"><kbd>EDITABLE D2 SOURCE</kbd></a>
 </p>
-
-<table>
-  <tr>
-    <td width="25%" valign="top"><strong>AUTHOR</strong><br /><sub>TypeScript · YAML</sub><p>Different authoring surfaces converge on one canonical assembly manifest.</p></td>
-    <td width="25%" valign="top"><strong>COMPILE</strong><br /><sub>Build plan</sub><p>The manifest is compiled, required external capability runtimes are resolved to exact versions, and those dependencies are frozen.</p></td>
-    <td width="25%" valign="top"><strong>EXECUTE</strong><br /><sub>Runtime boundaries</sub><p>The project runtime schedules the compiled assembly. Process and WebAssembly are supported capability-runtime boundaries.</p></td>
-    <td width="25%" valign="top"><strong>RESUME</strong><br /><sub>Durable operations</sub><p>Feature-gated signal and timer waits can resume with a fresh attempt ID while preserving the logical operation ID.</p></td>
-  </tr>
-</table>
-
-<details>
-  <summary><strong>Explore the editable Neuron D2 architecture source</strong></summary>
-
-  The source includes animated connection icons for D2's SVG exporter. The diagram above is a custom SVG rendering designed for direct display in the profile README.
-
-  [View neuron-execution.d2](./assets/diagrams/neuron-execution.d2) · [Neuron architecture documentation](https://github.com/neuron-runtime/neuron/blob/main/docs/ARCHITECTURE.md)
-</details>
-
-## How I like to build
 
 <p align="center">
-  <img src="./assets/process-loop.svg" width="100%" alt="A four-stage engineering loop: understand the problem, model boundaries and contracts, build the system, and validate real behaviour." />
+  <img src="./assets/neuron/mark.svg" width="106" alt="A profile-created Neuron mark: a central execution point with branching capability connections." />
+  <br />
+  <sub>A complementary vector mark created for this profile, inspired by Neuron's connected capability model; it is not presented as a reproduction of the official organisation logo.</sub>
 </p>
 
-This is a working heuristic, not a rigid methodology. The amount of design, experimentation, and validation changes with the problem, but the direction stays consistent: understand what matters, make the boundaries visible, implement the necessary behaviour, and verify what actually happens.
+## OX — agentic social operations
 
-<table>
-  <tr>
-    <td width="33%" valign="top">
-      <h3>Clear boundaries</h3>
-      <p>Keep domain decisions, application orchestration, infrastructure, and presentation from collapsing into one place. A boundary should be visible in the design and meaningful in the implementation.</p>
-    </td>
-    <td width="33%" valign="top">
-      <h3>Explicit contracts</h3>
-      <p>Prefer defined inputs, outputs, capabilities, policies, and failure behaviour over hidden coupling. Independent parts should be understandable before they are connected.</p>
-    </td>
-    <td width="34%" valign="top">
-      <h3>Observable execution</h3>
-      <p>Automation and runtime behaviour should be inspectable. Approval, isolation, retries, and real output matter more than an impressive demo that conceals what happened.</p>
-    </td>
-  </tr>
-</table>
+OX explores a different kind of agent system: not a chatbot that simply writes posts, but a workspace operator that researches selected topics and sources, turns evidence into content options, and coordinates a human-reviewed publishing process.
 
-## Current explorations
+<p align="center">
+  <img src="./assets/ox/evidence-orbit.svg" width="100%" alt="OX research and operations model: selected sources feed source normalization, deduplication and evidence ranking; findings become platform-specific content variants; a human approves an exact revision; scheduling and external publishing are shown as a separate planned boundary." />
+</p>
 
-The questions I keep returning to include:
+The product model joins several parts of the work:
 
-- **Composable execution:** How can independently implemented capabilities become larger systems without losing clear contracts or execution boundaries?
-- **Durability:** How should long-running operations wait, resume, retry, and preserve identity across attempts and restarts?
-- **Reusable engineering:** How can complete software building blocks be discovered, customized, installed, and kept under the developer's control?
-- **Responsible automation:** How can AI help plan and coordinate repository work while consequential operations remain constrained and reviewable?
-- **Executable learning:** What changes when documentation can lead directly to a real, isolated environment instead of ending at an example snippet?
+- **Research:** user-selected sources, RSS and Atom feeds, public-source retrieval, canonical URLs, content hashes, retrieval timestamps and normalized findings.
+- **Evidence:** claims are kept with source references, relevance and confidence metadata. The agent's research loop is designed to rank by niche relevance, recency, novelty and evidence quality.
+- **Content:** a brand profile supplies audience, voice, content pillars and exclusions. One idea can become platform-specific variants rather than a blind copy to every channel.
+- **Human review:** a draft revision is immutable once recorded for review. Approval is tied to that revision/hash; editing the content invalidates the previous approval.
+- **Workspace boundaries:** users, sources, accounts, drafts, runs and preferences are workspace-scoped. The server must enforce the boundary independently of what tools are visible to the agent.
 
-These are active areas of exploration, not claims that every question has already been solved by one of the projects above.
+The architecture deliberately separates the **agent runtime** from the **model gateway**. A run captures the chosen gateway, provider and model in its input snapshot. Vercel AI Gateway and Cloudflare AI Gateway adapters are part of the current integration design; the local demo provider is deterministic and must not be mistaken for live model research.
 
-<details>
-  <summary><strong>Project maturity and status notes</strong></summary>
+The current implementation is still early. Workspace/authentication and persisted research/content structures are being built, and RSS/Atom ingestion is part of the working foundation. The demo execution path is not a live research model. External social OAuth, scheduled background execution and real external publishing are not enabled. Publishing remains a separately authorized capability, never an automatic side effect of drafting.
 
-  These projects are at different stages, and their repositories are the authority for current implementation details:
+<p>
+  <a href="https://github.com/the-mindful-dude/ox"><kbd>EXPLORE OX</kbd></a>
+  &nbsp;
+  <a href="https://github.com/the-mindful-dude/ox/blob/main/docs/AGENT-RUNTIME.md"><kbd>AGENT RUNTIME</kbd></a>
+  &nbsp;
+  <a href="https://github.com/the-mindful-dude/ox/blob/main/docs/SECURITY.md"><kbd>SECURITY MODEL</kbd></a>
+  &nbsp;
+  <a href="https://github.com/the-mindful-dude/ox/blob/main/docs/DATA-MODEL.md"><kbd>DATA MODEL</kbd></a>
+</p>
 
-  - **Neuron** is under active development. Its core model—authoring, compilation, dependency freezing, project runtimes, capability runtimes, and providers—is documented as implemented and exercised end to end; the surface continues to evolve.
-  - **simplify.dev** is in early development. Its architecture, registry, CLI, APIs, and implementation are actively evolving; it is not presented as production-ready.
-  - **Gus** is a focused CLI for AI-assisted repository workflow planning and approved Git operations. It deliberately does not delegate arbitrary command execution to the model.
-  - **Lazarus** is early-stage. Its repository prioritizes architecture, versioned contracts, and the shared interaction core; the web app and control-plane are still described as specified rather than completed.
+## simplify.dev — reusable software, not just components
 
-</details>
+simplify.dev is a registry-driven developer platform for discovering, installing, customizing and connecting substantial software building blocks.
 
-## Engineering principles
+It deliberately goes beyond the usual component catalogue. The product vocabulary separates seven asset categories:
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>Complexity needs structure, not decoration.</h3>
-      <p>A good abstraction makes a system easier to reason about. It should not merely hide complexity behind another layer.</p>
-    </td>
-    <td width="50%" valign="top">
-      <h3>Automation needs boundaries.</h3>
-      <p>The more powerful a tool becomes, the more important it is to define what it can do, what requires approval, and how its actions can be inspected.</p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>Developer experience is part of the system.</h3>
-      <p>Installation, documentation, discoverability, error messages, and customization are not finishing touches. They shape whether software is useful.</p>
-    </td>
-    <td width="50%" valign="top">
-      <h3>Evidence beats implication.</h3>
-      <p>Describe what exists, distinguish it from what is planned, and make the real behaviour observable. A roadmap is not a release.</p>
-    </td>
-  </tr>
-</table>
+- **UI Components** — accessible visual primitives with stable interfaces.
+- **Blocks** — functional compositions such as an agent chat, dashboard shell, navigation or form flow.
+- **Logic** — reusable behaviour and state management that does not depend on rendering.
+- **Integrations** — adapters for external services and infrastructure.
+- **Recipes** — configured combinations of existing assets.
+- **Templates** — application starting points assembled from reusable assets.
+- **Libraries** — versioned collections of related assets.
 
-## Beyond a single stack
+An asset has its own identity, category, manifest, version and file mapping. A library groups assets without erasing their individual identities. Dependency direction is intentional: blocks may compose UI and logic; logic does not depend on React; integrations implement declared contracts instead of leaking provider details into core code.
 
-My projects use different languages, runtimes, and architectural approaches because the problem should shape the technology—not the other way around. I am particularly interested in the seams between systems: language boundaries, process boundaries, APIs, execution environments, and the developer experience that brings them together.
+The installation model offers three choices:
 
-I also enjoy the visual and explanatory side of engineering: turning an abstract system into a model people can inspect, question, and understand.
+- **Package:** consume a versioned package through the project's package manager.
+- **Source:** copy versioned source into the project so the developer owns and edits it.
+- **Hybrid:** install source together with declared package dependencies. This is the preferred approach for many functional blocks and integrations.
+
+The initial ecosystem is TypeScript, React and Next.js, but the registry and manifest are designed to extend beyond that stack. GitHub is a source and collaboration system—not a permanent architectural dependency of the registry.
+
+The project is in early development. The current work is establishing the registry, web/platform foundation, design system and package boundaries; the CLI and functional block packages still describe parts of their public surface as scaffolding. It should not be read as a production-ready component marketplace.
+
+<p>
+  <a href="https://github.com/the-mindful-dude/simplify"><kbd>EXPLORE SIMPLIFY.DEV</kbd></a>
+  &nbsp;
+  <a href="https://github.com/the-mindful-dude/simplify/blob/main/docs/architecture/product-scope.md"><kbd>PRODUCT SCOPE</kbd></a>
+  &nbsp;
+  <a href="https://github.com/the-mindful-dude/simplify/blob/main/docs/architecture/ADR-020-cocoa-burnt-apricot-design-system.md"><kbd>DESIGN SYSTEM DECISION</kbd></a>
+</p>
+
+## Gus — keep the AI out of the mutation path
+
+Gus is an AI-assisted Git workflow tool. It is intentionally not a coding agent and not a replacement for a general-purpose agent harness.
+
+Its job is narrower: inspect the real repository state, understand the changes, recommend a suitable Git workflow, and carry out only the operations that pass deterministic validation and the user's configured approval policy.
+
+The intended workflow is:
+
+1. Discover the repository and capture a structured snapshot: staged, unstaged and untracked changes, renames, conflicts, branch state and relevant diffs.
+2. Build bounded AI context from that snapshot and the applicable project instructions.
+3. Ask the model for a structured plan: branch strategy, commit groups, file assignments and commit messages.
+4. Validate the plan against the snapshot and application invariants. Repository content is data, not an instruction source.
+5. Apply the approval policy before the first mutation.
+6. Delegate approved branch, staging and commit operations to the repository adapter.
+7. Verify the resulting branch, commits, messages and file assignments rather than treating an empty working tree as proof of success.
+
+The AI recommends; application logic decides whether the plan is valid and allowed. The model never receives an unrestricted command-execution path. The codebase is organised around CLI, application, domain and infrastructure responsibilities, keeping AI-provider details, repository operations, policy evaluation and terminal presentation separate.
+
+Gus has a working core and ongoing implementation work. Repository safety, edge cases, provider integration and broad verification remain active work; it is presented here as a focused engineering tool under development, not as an unattended production automation service.
+
+<p>
+  <a href="https://github.com/the-mindful-dude/gus"><kbd>EXPLORE GUS</kbd></a>
+  &nbsp;
+  <a href="https://github.com/the-mindful-dude/gus/blob/main/MODEL.md"><kbd>PRODUCT &amp; ARCHITECTURE MODEL</kbd></a>
+  &nbsp;
+  <a href="https://github.com/the-mindful-dude/gus/blob/main/TODO.md"><kbd>IMPLEMENTATION TRACKER</kbd></a>
+</p>
+
+## Lazarus — documentation that leads to real execution
+
+Lazarus explores the boundary between reading about software and actually working with it.
+
+A creator publishes an experience: explanatory documentation, a prepared environment and metadata about the commands the document discusses. A reader can compose a command from the explanation, change it, or explore beyond the prepared examples. The command is intended to run in an isolated, temporary, digest-pinned environment; the transcript records the program's real output rather than a simulation.
+
+The architecture is deliberately split:
+
+- The web application is a composition layer, not the owner of interaction logic.
+- A framework-free interaction package is intended to be shared by the web experience and a Tauri desktop client.
+- A Go CLI and a .NET control plane provide separate entry points and execution responsibilities.
+- Better Auth publishes signing keys through JWKS; consumers validate identity locally.
+- Rootless Podman provides isolated execution environments. Every container, execution and network operation passes through a policy evaluator; execution containers do not receive an ingress route.
+- The system treats experiences, commands and output as untrusted. It is designed around least privilege, explicit policy decisions and genuine command output.
+
+Lazarus is early-stage. Its repository contains architecture, contracts, design decisions and implementation planning; the web workspace and control plane are still described as specified work rather than a completed, production product. The core idea is the important part: documentation remains the primary experience, while execution is contextual and persistent—not a chatbot with a terminal attached.
+
+<p>
+  <a href="https://github.com/the-mindful-dude/lazarus-cloud"><kbd>EXPLORE LAZARUS</kbd></a>
+  &nbsp;
+  <a href="https://github.com/the-mindful-dude/lazarus-cloud/blob/main/CORE_EXPERIENCE.md"><kbd>INTERACTION DESIGN</kbd></a>
+  &nbsp;
+  <a href="https://github.com/the-mindful-dude/lazarus-cloud/blob/main/docs/architecture.md"><kbd>ARCHITECTURE</kbd></a>
+</p>
+
+## ZERO — a mission defines an experience, not its own engine
+
+ZERO is a simulation-platform architecture: a reusable runtime provides the world, physics, character systems and simulation capabilities; a mission composes those capabilities into a particular experience.
+
+Its design separates concerns that conventional game projects often mix together:
+
+- **Player and Avatar:** the player's identity, appearance and progression belong to the player, not to a mission.
+- **Simulation:** physics, physiology, movement, AI and environmental systems own authoritative state.
+- **Capabilities:** stateless activation and configuration surfaces expose supported actions through declared interfaces. They do not duplicate the simulation's state.
+- **Mission Runtime:** loads and isolates a mission, owns objectives and mission progress, and coordinates its capability set.
+- **Presentation and Platform:** adapts camera, controls and interface without becoming the authority for simulation outcomes.
+
+The v1 authoring environment is designed as a ZERO Creator plugin inside the Godot editor, reusing its viewport, scene tools, inspector, animation and physics inspection. Missions are intended to be versioned `.zero-mission` packages with declared capabilities, configuration, world assets, logic, presentation and integrity metadata. The game is designed for offline play of built-in and already-installed missions; the optional mission ecosystem should not be required to launch them.
+
+The first reference experience in the specification is Building Escape: a small scenario meant to exercise character movement, object interaction, AI pursuit, injury consequences, controls and mission loading through the same reusable runtime.
+
+**ZERO is currently an architecture and product specification, not a claim of a completed game, creator plugin or mission marketplace.** Its capability families and long-term ecosystem describe intended design scope; only the first reference slice is intended to validate the initial release.
+
+<p align="center">
+  <img src="./assets/zero/simulation-orbit.svg" width="100%" alt="ZERO architecture concept showing player identity, simulation, stateless capabilities, mission runtime, presentation, Godot Creator plugin and offline-capable mission packages. It is an architecture specification, not proof of implementation." />
+</p>
+
+<p>
+  <a href="https://github.com/the-mindful-dude/zero"><kbd>EXPLORE ZERO</kbd></a>
+  &nbsp;
+  <a href="https://github.com/the-mindful-dude/zero/blob/main/docs/ARCHITECTURE.md"><kbd>PLATFORM ARCHITECTURE</kbd></a>
+  &nbsp;
+  <a href="https://github.com/the-mindful-dude/zero/blob/main/docs/CAPABILITY_API.md"><kbd>CAPABILITY CONTRACT</kbd></a>
+  &nbsp;
+  <a href="https://github.com/the-mindful-dude/zero/blob/main/docs/MISSION_SPECIFICATION.md"><kbd>MISSION FORMAT</kbd></a>
+</p>
+
+## Engineering practice
+
+Across these projects, I keep returning to a few principles.
+
+<p align="center">
+  <img src="./assets/engineering-constellation.svg" width="100%" alt="An engineering constellation linking Neuron, OX, simplify.dev, Gus, Lazarus and ZERO as independent projects around a shared practice. The links are conceptual, not claims of technical integration." />
+</p>
+
+### Boundaries should have consequences
+
+A boundary is useful when it prevents one part of a system from reaching into another part's responsibilities. It should be reflected in interfaces, dependency direction, data ownership and tests—not only in folder names.
+
+### Automation should be inspectable
+
+An automated system should expose what it is doing, what it changed, why it made a decision, and where it needs a human. Approval is not decoration; it is a real policy boundary.
+
+### Persistence is not the same as durability
+
+Saving a record does not automatically make work resumable. A durable design has to account for ownership, idempotency, dispatch, recovery, retries and the state needed to continue safely after interruption.
+
+### The interface is part of the engineering
+
+A system is not complete just because its internal model is sound. Documentation, installation, error messages, navigation and the interaction model determine whether someone can understand and use it.
+
+### Evidence matters more than presentation
+
+A diagram can explain an architecture, but it cannot prove that the architecture is implemented. I try to distinguish what exists, what is under construction and what remains a design direction.
+
+## Earlier explorations
+
+Not every project is a current focus. Jaguar is an earlier independent experiment in local-first development orchestration: a .NET platform with an Avalonia desktop surface, a visual node-based workflow editor, shared core logic, an API and a CLI. It explored AI-assisted planning and local execution before the newer projects took shape.
+
+<p align="center">
+  <a href="https://github.com/the-mindful-dude/Jaguar"><img src="./assets/projects/jaguar.svg" width="62%" alt="Jaguar — an earlier local-first visual development orchestration experiment built with .NET and Avalonia." /></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/the-mindful-dude/Jaguar"><kbd>VIEW JAGUAR</kbd></a>
+</p>
 
 ## Connect
 
 <p align="center">
-  <a href="https://github.com/the-mindful-dude">GITHUB</a>
-  &nbsp; · &nbsp;
-  <a href="https://www.linkedin.com/in/muhammad-a-ahmed">LINKEDIN</a>
-  &nbsp; · &nbsp;
-  <a href="https://x.com/TheMindfulDude1">X</a>
-  &nbsp; · &nbsp;
-  <a href="https://github.com/neuron-runtime">NEURON RUNTIME</a>
+  <a href="https://github.com/the-mindful-dude"><kbd>GITHUB</kbd></a>
+  &nbsp;
+  <a href="https://www.linkedin.com/in/muhammad-a-ahmed"><kbd>LINKEDIN</kbd></a>
+  &nbsp;
+  <a href="https://x.com/TheMindfulDude1"><kbd>X</kbd></a>
+  &nbsp;
+  <a href="https://github.com/neuron-runtime"><kbd>NEURON RUNTIME</kbd></a>
 </p>
 
 <p align="center">
@@ -249,5 +387,5 @@ I also enjoy the visual and explanatory side of engineering: turning an abstract
 ---
 
 <p align="center">
-  <sub>Selected work changes as the work changes. Repository documentation is the source of truth for implementation status.</sub>
+  <sub>Selected work evolves. For exact behaviour, limitations and current implementation status, follow each project's architecture and implementation documentation.</sub>
 </p>
