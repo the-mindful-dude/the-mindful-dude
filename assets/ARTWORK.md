@@ -1,47 +1,32 @@
 # Profile visual system
 
-The profile uses a custom silver/chrome visual system with project-specific colour accents. The README itself stays native GitHub Markdown and supported HTML; all visual styling lives inside local SVG assets.
+The profile uses a graphite and silver visual language with restrained, project-specific accents. The hero is intentionally preserved as the primary identity visual; the selected-work layout remains a responsive set of linked SVG project cards.
 
-## Brand language
+## Visual direction
 
-- Graphite canvas and soft silver chrome for the personal identity.
-- Violet is reserved for systems, orchestration, and key interaction points.
-- Project visuals receive their own secondary accent so the page does not collapse into a single monochrome tone:
-  - Neuron: violet and ice silver.
-  - OX: violet and sea-glass teal.
-  - simplify.dev: cocoa / burnt apricot.
-  - Gus: aged brass and pale amber.
-  - Lazarus: mineral teal and cyan.
-  - ZERO: warm brass and simulation amber.
-- No external fonts, raster background services, scripts, inline README styles, or remote images are required.
+- Graphite canvas and silver typography establish the shared visual system.
+- Violet is reserved for Neuron and selected system-level emphasis.
+- Project visuals use semantic accents: Neuron violet/ice, OX sea-glass teal, simplify.dev apricot, Gus aged brass, Lazarus mineral teal, ZERO simulation amber, Jaguar muted green.
+- Visuals should depict the product's actual interface, artifact or environment. Avoid generic orbit motifs, decorative signal paths, and animated lines without an explicit semantic meaning.
+- Animation is used only when it communicates an actual state change. The project card illustrations are static and readable at desktop and mobile sizes.
 
 ## Assets
 
-- `hero-animated.svg`, `hero-static.svg`, `hero-mobile.svg`, `hero-mobile-static.svg`: responsive identity mastheads with animated silver chrome and a reduced-motion alternative.
-- `neuron/mark.svg`: a new profile illustration inspired by Neuron's capability-graph model. It is a complementary artwork, not a claim to reproduce the official organisation logo exactly.
-- `neuron/runtime-theatre.svg`: custom animated architecture and terminal visual: TypeScript Assembly authoring, derived fan-out/fan-in, guarded dispatch, detached execution, build/resolve/freeze, worker hosting, dispatch intent, leases, waits, delivery and recovery.
-- `diagrams/neuron-runtime.d2`: editable D2 source for the same conceptual topology, including animated connection pulses.
-- `ox/evidence-orbit.svg`: research provenance, platform-specific drafts, revision-bound human approval and the explicit current boundary around external publishing.
-- `zero/simulation-orbit.svg`: conceptual simulation ownership and mission composition, clearly labelled as an architecture/specification project.
-- `engineering-constellation.svg`: a thematic map of independent projects.
-- `projects/*.svg`: landscape project cards for larger displays.
-- `projects/mobile/*.svg`: compact, portrait project art selected through `<picture>` on narrow screens.
+- Hero files remain the responsive personal identity artwork, with static reduced-motion alternatives.
+- `projects/*.svg` and `projects/mobile/*.svg` are the linked project cards. Each card now depicts a recognizable product surface: Assembly editor, OX operations workspace, software asset registry, Git inspection terminal, documentation plus isolated shell, ZERO simulation scene and Jaguar workflow editor.
+- `neuron/assembly-graph.svg` pairs a TypeScript authoring view with the dependency graph derived from result references.
+- `neuron/runtime-theatre.svg` depicts the runtime inspector, N.O.R.E. scheduler, process/WASM hosts and execution log.
+- `neuron/durable-lifecycle.svg` shows the persisted dispatch, fenced lease, execution/wait and restart recovery protocol.
+- `ox/evidence-orbit.svg` is retained at its existing path but now depicts an OX operations workspace: automations, monitors, run trace and human action gate.
+- `zero/simulation-orbit.svg` is retained at its existing path but now depicts a Godot-style mission-authoring viewport and the separation between runtime-owned systems and mission-owned configuration.
+- `engineering-constellation.svg` now presents five engineering principles as an editorial panel, not a network diagram.
+- `diagrams/neuron-runtime.d2` is editable source for the semantic Assembly/runtime/durability model. Edges represent actual dependencies or state transitions; there are no animated pulses.
+- `diagrams/project-constellation.d2` is retained as a filename for compatibility but now describes the five independent engineering principles without claiming project integration.
 
-## Re-rendering D2
+## Accessibility and responsive behavior
 
-Install the D2 CLI, then use:
-
-```bash
-d2 assets/diagrams/neuron-runtime.d2 assets/neuron/neuron-runtime-d2.svg
-d2 assets/diagrams/project-constellation.d2 assets/engineering-constellation-d2.svg
-```
-
-D2 supports animated connections on a single board with `icon.style.animated`, and animated multi-board SVG/GIF exports through `vars.d2-config.animate-interval`. Animation remains an alpha feature in D2's current documentation. The README's main Neuron SVG is an independently authored rendering so it can present the TypeScript console, graph semantics and durability lifecycle together in one controlled composition.
-
-## Accessibility and mobile
-
-- Hero offers a dedicated mobile layout and a static reduced-motion alternative.
-- SVGs contain titles and descriptions; README image references contain meaningful alt text.
-- Project cards are inline-linked images rather than Markdown layout tables, so they can wrap naturally on narrow screens.
-- README text is not embedded in image-only panels; project explanations remain selectable text.
-- The diagrams are conceptual visual explanations and must be read alongside the linked authoritative project documentation.
+- Every SVG has a title and description; README image references have meaningful alt text.
+- Project cards are linked images inside responsive `picture` elements, not tables.
+- SVG text remains selectable only in the source; the README descriptions remain real Markdown text.
+- Motion respects reduced-motion preferences in the hero assets. Product diagrams are static to preserve clarity.
+- These visuals are explanatory concepts, not evidence that a planned feature is implemented. Follow each repository's architecture and implementation documentation for status.
