@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="670" viewBox="0 0 600 670" role="img" aria-labelledby="t d">
+<title id="t">simplify.dev — DEVELOPER EXPERIENCE</title><desc id="d">Mobile project artwork for simplify.dev using a dedicated project accent and a condensed icon composition.</desc>
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#0C1017"/><stop offset=".6" stop-color="#191C26"/><stop offset="1" stop-color="#10151D"/></linearGradient>
+<linearGradient id="metal" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#687281"/><stop offset=".23" stop-color="#F1F3F7"/><stop offset=".48" stop-color="#8E98A7"/><stop offset=".7" stop-color="#E3E7EE"/><stop offset="1" stop-color="#73808F"/></linearGradient>
+<linearGradient id="accent" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#F0C7A6"/><stop offset=".5" stop-color="#D89B77"/><stop offset="1" stop-color="#F0C7A6"/></linearGradient>
+<radialGradient id="glow"><stop stop-color="#D89B77" stop-opacity=".25"/><stop offset="1" stop-color="#D89B77" stop-opacity="0"/></radialGradient>
+<pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M28 0H0V28" fill="none" stroke="#CBD4E0" opacity=".055"/></pattern>
+</defs>
+<rect width="600" height="670" rx="24" fill="url(#bg)" stroke="#46505E" stroke-width="2"/>
+<rect width="600" height="670" rx="24" fill="url(#grid)"/>
+<ellipse cx="300" cy="278" rx="240" ry="225" fill="url(#glow)"/>
+<path d="M34 35H566" stroke="url(#metal)" stroke-opacity=".25"/>
+<text x="40" y="78" fill="#AEB8C7" font-family="Arial" font-size="17" font-weight="700" letter-spacing="2.5">DEVELOPER EXPERIENCE</text>
+<g transform="translate(300 278)"><circle r="145" fill="none" stroke="#DCE3EC" stroke-opacity=".2"/><g transform="rotate(-12)"><rect x="-115" y="-103" width="158" height="206" rx="18" fill="#211A17" stroke="#8D6651" stroke-width="2"/><rect x="-68" y="-83" width="158" height="206" rx="18" fill="#2B211D" stroke="#B78265" stroke-width="2"/><rect x="-18" y="-62" width="158" height="206" rx="18" fill="#36251E" stroke="url(#accent)" stroke-width="3"/><path d="M7-25H102M7 8H89M7 41H102" stroke="#F0D7C9" stroke-width="7" stroke-linecap="round"/><circle cx="95" cy="100" r="23" fill="url(#accent)"/><path d="M84 100l8 8 16-19" fill="none" stroke="#211613" stroke-width="4" stroke-linecap="round"/></g></g>
+<path d="M40 476H560" stroke="#AEB8C7" stroke-opacity=".28"/>
+<text x="40" y="548" fill="url(#metal)" font-family="Arial" font-size="46" font-weight="700" letter-spacing="-1.7">simplify.dev</text>
+<rect x="42" y="580" width="64" height="4" rx="2" fill="url(#accent)"/>
+<text x="40" y="624" fill="#9CA8B8" font-family="Arial" font-size="15" letter-spacing="1.4">THE MINDFUL DUDE / SELECTED WORK</text>
+</svg>
