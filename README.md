@@ -6,15 +6,15 @@
 </picture>
 
 <p align="center">
-  <a href="#selected-work"><kbd>&nbsp; **SELECTED WORK ↘** &nbsp;</kbd></a>
+  <a href="#selected-work"><kbd>&nbsp;&nbsp; <strong>SELECTED WORK ↘</strong> &nbsp;&nbsp;</kbd></a>
   &nbsp;
-  <a href="#inside-neuron"><kbd>&nbsp; **NEURON / DEEP DIVE** &nbsp;</kbd></a>
+  <a href="#inside-neuron"><kbd>&nbsp;&nbsp; <strong>NEURON / DEEP DIVE</strong> &nbsp;&nbsp;</kbd></a>
   &nbsp;
-  <a href="#engineering-practice"><kbd>&nbsp; **ENGINEERING PRACTICE** &nbsp;</kbd></a>
+  <a href="#engineering-practice"><kbd>&nbsp;&nbsp; <strong>ENGINEERING PRACTICE</strong> &nbsp;&nbsp;</kbd></a>
   &nbsp;
-  <a href="#earlier-explorations"><kbd>&nbsp; **EARLIER WORK** &nbsp;</kbd></a>
+  <a href="#earlier-explorations"><kbd>&nbsp;&nbsp; <strong>EARLIER WORK</strong> &nbsp;&nbsp;</kbd></a>
   &nbsp;
-  <a href="#connect"><kbd>&nbsp; **CONNECT** &nbsp;</kbd></a>
+  <a href="#connect"><kbd>&nbsp;&nbsp; <strong>CONNECT</strong> &nbsp;&nbsp;</kbd></a>
 </p>
 
 <p align="center">
@@ -61,15 +61,15 @@ The interesting part is what happens beyond a simple task sequence: independent 
 </p>
 
 <p align="center">
-  <a href="./assets/diagrams/neuron-runtime.d2"><kbd>&nbsp; **EDITABLE RUNTIME D2 ↗** &nbsp;</kbd></a>
+  <a href="./assets/diagrams/neuron-runtime.d2"><kbd>&nbsp;&nbsp; <strong>EDITABLE RUNTIME D2 ↗</strong> &nbsp;&nbsp;</kbd></a>
   &nbsp;
-  <a href="https://github.com/neuron-runtime/neuron"><kbd>&nbsp; **NEURON SOURCE ↗** &nbsp;</kbd></a>
+  <a href="https://github.com/neuron-runtime/neuron"><kbd>&nbsp;&nbsp; <strong>NEURON SOURCE ↗</strong> &nbsp;&nbsp;</kbd></a>
 </p>
 
 ### From Assembly to a running system
 
 <p align="center">
-  <img src="./assets/neuron/runtime-theatre.svg" width="100%" alt="Neuron execution theatre showing the TypeScript Assembly SDK, derived graph execution, process and WASM capability hosting, N.O.R.E. scheduling, dispatch intents, leases, waits and recovery." />
+  <img src="./assets/neuron/runtime-theatre.svg" width="100%" alt="Neuron runtime inspector showing a frozen Assembly manifest, N.O.R.E. scheduler state, separate process and WASM worker hosts, and concrete execution log entries." />
 </p>
 
 ### Durability is an execution protocol
@@ -77,7 +77,7 @@ The interesting part is what happens beyond a simple task sequence: independent 
 N.O.R.E. can persist state and dispatch intent, claim work with compare-and-swap leases, suspend on signals or timers, and recover unfinished execution after restart. Delivery is **at least once**: retries get a new attempt ID but retain the logical operation ID, so capability implementations can deduplicate side effects safely.
 
 <p align="center">
-  <img src="./assets/neuron/durable-lifecycle.svg" width="100%" alt="Neuron durable execution lifecycle: transactional state and dispatch intent, CAS lease claims, process or WASM execution, signal and timer waits, restart recovery and at-least-once redelivery with stable logical operation identity." />
+  <img src="./assets/neuron/durable-lifecycle.svg" width="100%" alt="Neuron durability protocol: transactional dispatch intent, fenced lease claim, checkpointed execution or suspension, restart recovery and at-least-once retry with a new attempt ID and stable logical operation ID." />
 </p>
 
 <details>
@@ -119,9 +119,9 @@ N.O.R.E. can persist state and dispatch intent, claim work with compare-and-swap
   **Recovery semantics:** signal delivery IDs are idempotency keys. Reusing an ID with a different payload is rejected. A retry receives a new attempt ID while retaining the logical operation ID. This is at-least-once dispatch, not exactly-once external effects.
 
   <p>
-    <a href="https://github.com/neuron-runtime/neuron"><kbd>&nbsp; **NEURON REPOSITORY** &nbsp;</kbd></a>
+    <a href="https://github.com/neuron-runtime/neuron"><kbd>&nbsp;&nbsp; <strong>NEURON REPOSITORY</strong> &nbsp;&nbsp;</kbd></a>
     &nbsp;
-    <a href="./assets/diagrams/neuron-runtime.d2"><kbd>&nbsp; **EDITABLE D2 SOURCE** &nbsp;</kbd></a>
+    <a href="./assets/diagrams/neuron-runtime.d2"><kbd>&nbsp;&nbsp; <strong>EDITABLE D2 SOURCE</strong> &nbsp;&nbsp;</kbd></a>
   </p>
 </details>
 
@@ -156,11 +156,7 @@ The latest OX repository documentation records real progress: workspace-scoped a
 The runtime and model gateway are replaceable adapters. OX retains authority over workspace identity, policy, automation/run records, approvals and audit history; an external runtime must not become a second source of truth.
 
 <p>
-  <a href="https://github.com/the-mindful-dude/ox"><kbd>&nbsp; **EXPLORE OX** &nbsp;</kbd></a>
-  &nbsp;
-  <a href="https://github.com/the-mindful-dude/ox/blob/feat/durable-agent-checkpoints/docs/ARCHITECTURE.md"><kbd>&nbsp; **PLATFORM ARCHITECTURE** &nbsp;</kbd></a>
-  &nbsp;
-  <a href="https://github.com/the-mindful-dude/ox/blob/feat/durable-agent-checkpoints/docs/AUTOMATION-MODEL.md"><kbd>&nbsp; **AUTOMATION MODEL** &nbsp;</kbd></a>
+  <a href="https://github.com/the-mindful-dude/ox"><kbd>&nbsp;&nbsp; <strong>EXPLORE OX</strong> &nbsp;&nbsp;</kbd></a>
 </p>
 
 ## simplify.dev — reusable software, not just components
@@ -190,7 +186,7 @@ The initial ecosystem is TypeScript, React and Next.js, but the registry and man
 The project is in early development. The current work is establishing the registry, web/platform foundation, design system and package boundaries; the CLI and functional block packages still describe parts of their public surface as scaffolding. It should not be read as a production-ready component marketplace.
 
 <p>
-  <a href="https://github.com/the-mindful-dude/simplify"><kbd>&nbsp; **EXPLORE SIMPLIFY.DEV** &nbsp;</kbd></a>
+  <a href="https://github.com/the-mindful-dude/simplify"><kbd>&nbsp;&nbsp; <strong>EXPLORE SIMPLIFY.DEV</strong> &nbsp;&nbsp;</kbd></a>
 </p>
 
 ## Gus — keep the AI out of the mutation path
@@ -214,11 +210,11 @@ The AI recommends; application logic decides whether the plan is valid and allow
 Gus has a working core and ongoing implementation work. Repository safety, edge cases, provider integration and broad verification remain active work; it is presented here as a focused engineering tool under development, not as an unattended production automation service.
 
 <p>
-  <a href="https://github.com/the-mindful-dude/gus"><kbd>&nbsp; **EXPLORE GUS** &nbsp;</kbd></a>
+  <a href="https://github.com/the-mindful-dude/gus"><kbd>&nbsp;&nbsp; <strong>EXPLORE GUS</strong> &nbsp;&nbsp;</kbd></a>
   &nbsp;
-  <a href="https://github.com/the-mindful-dude/gus/blob/main/MODEL.md"><kbd>&nbsp; **PRODUCT &amp; ARCHITECTURE MODEL** &nbsp;</kbd></a>
+  <a href="https://github.com/the-mindful-dude/gus/blob/main/MODEL.md"><kbd>&nbsp;&nbsp; <strong>PRODUCT &amp; ARCHITECTURE MODEL</strong> &nbsp;&nbsp;</kbd></a>
   &nbsp;
-  <a href="https://github.com/the-mindful-dude/gus/blob/main/TODO.md"><kbd>&nbsp; **IMPLEMENTATION TRACKER** &nbsp;</kbd></a>
+  <a href="https://github.com/the-mindful-dude/gus/blob/main/TODO.md"><kbd>&nbsp;&nbsp; <strong>IMPLEMENTATION TRACKER</strong> &nbsp;&nbsp;</kbd></a>
 </p>
 
 ## Lazarus — documentation that leads to real execution
@@ -239,7 +235,7 @@ The architecture is deliberately split:
 Lazarus is early-stage. Its repository contains architecture, contracts, design decisions and implementation planning; the web workspace and control plane are still described as specified work rather than a completed, production product. The core idea is the important part: documentation remains the primary experience, while execution is contextual and persistent—not a chatbot with a terminal attached.
 
 <p>
-  <a href="https://github.com/the-mindful-dude/lazarus-cloud"><kbd>&nbsp; **EXPLORE LAZARUS** &nbsp;</kbd></a>
+  <a href="https://github.com/the-mindful-dude/lazarus-cloud"><kbd>&nbsp;&nbsp; <strong>EXPLORE LAZARUS</strong> &nbsp;&nbsp;</kbd></a>
 </p>
 
 ## ZERO — a mission defines an experience, not its own engine
@@ -265,13 +261,13 @@ The first reference experience in the specification is Building Escape: a small 
 </p>
 
 <p>
-  <a href="https://github.com/the-mindful-dude/zero"><kbd>&nbsp; **EXPLORE ZERO** &nbsp;</kbd></a>
+  <a href="https://github.com/the-mindful-dude/zero"><kbd>&nbsp;&nbsp; <strong>EXPLORE ZERO</strong> &nbsp;&nbsp;</kbd></a>
   &nbsp;
-  <a href="https://github.com/the-mindful-dude/zero/blob/main/docs/ARCHITECTURE.md"><kbd>&nbsp; **PLATFORM ARCHITECTURE** &nbsp;</kbd></a>
+  <a href="https://github.com/the-mindful-dude/zero/blob/main/docs/ARCHITECTURE.md"><kbd>&nbsp;&nbsp; <strong>PLATFORM ARCHITECTURE</strong> &nbsp;&nbsp;</kbd></a>
   &nbsp;
-  <a href="https://github.com/the-mindful-dude/zero/blob/main/docs/CAPABILITY_API.md"><kbd>&nbsp; **CAPABILITY CONTRACT** &nbsp;</kbd></a>
+  <a href="https://github.com/the-mindful-dude/zero/blob/main/docs/CAPABILITY_API.md"><kbd>&nbsp;&nbsp; <strong>CAPABILITY CONTRACT</strong> &nbsp;&nbsp;</kbd></a>
   &nbsp;
-  <a href="https://github.com/the-mindful-dude/zero/blob/main/docs/MISSION_SPECIFICATION.md"><kbd>&nbsp; **MISSION FORMAT** &nbsp;</kbd></a>
+  <a href="https://github.com/the-mindful-dude/zero/blob/main/docs/MISSION_SPECIFICATION.md"><kbd>&nbsp;&nbsp; <strong>MISSION FORMAT</strong> &nbsp;&nbsp;</kbd></a>
 </p>
 
 ## Engineering practice
@@ -283,7 +279,7 @@ Across these projects, I keep returning to a few principles.
 </p>
 
 <p align="center">
-  <a href="./assets/diagrams/project-constellation.d2"><kbd>&nbsp; **EDITABLE ENGINEERING PRINCIPLES D2 ↗** &nbsp;</kbd></a>
+  <a href="./assets/diagrams/project-constellation.d2"><kbd>&nbsp;&nbsp; <strong>EDITABLE ENGINEERING PRINCIPLES D2 ↗</strong> &nbsp;&nbsp;</kbd></a>
 </p>
 
 ### Boundaries should have consequences
@@ -315,19 +311,19 @@ Not every project is a current focus. Jaguar is an earlier independent experimen
 </p>
 
 <p align="center">
-  <a href="https://github.com/the-mindful-dude/Jaguar"><kbd>&nbsp; **VIEW JAGUAR** &nbsp;</kbd></a>
+  <a href="https://github.com/the-mindful-dude/Jaguar"><kbd>&nbsp;&nbsp; <strong>VIEW JAGUAR</strong> &nbsp;&nbsp;</kbd></a>
 </p>
 
 ## Connect
 
 <p align="center">
-  <a href="https://github.com/the-mindful-dude"><kbd>&nbsp; **GITHUB** &nbsp;</kbd></a>
+  <a href="https://github.com/the-mindful-dude"><kbd>&nbsp;&nbsp; <strong>GITHUB</strong> &nbsp;&nbsp;</kbd></a>
   &nbsp;
-  <a href="https://www.linkedin.com/in/muhammad-a-ahmed"><kbd>&nbsp; **LINKEDIN** &nbsp;</kbd></a>
+  <a href="https://www.linkedin.com/in/muhammad-a-ahmed"><kbd>&nbsp;&nbsp; <strong>LINKEDIN</strong> &nbsp;&nbsp;</kbd></a>
   &nbsp;
-  <a href="https://x.com/TheMindfulDude1"><kbd>&nbsp; **X** &nbsp;</kbd></a>
+  <a href="https://x.com/TheMindfulDude1"><kbd>&nbsp;&nbsp; <strong>X</strong> &nbsp;&nbsp;</kbd></a>
   &nbsp;
-  <a href="https://github.com/neuron-runtime"><kbd>&nbsp; **NEURON RUNTIME** &nbsp;</kbd></a>
+  <a href="https://github.com/neuron-runtime"><kbd>&nbsp;&nbsp; <strong>NEURON RUNTIME</strong> &nbsp;&nbsp;</kbd></a>
 </p>
 
 <p align="center">
