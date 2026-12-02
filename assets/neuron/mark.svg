@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="360" viewBox="0 0 360 360" role="img" aria-labelledby="t d">
+<title id="t">Neuron mark</title><desc id="d">A custom vector interpretation of Neuron's capability graph: a central execution nucleus connected to branching, independently addressable nodes.</desc>
+<defs>
+  <radialGradient id="field"><stop stop-color="#A47BF4" stop-opacity=".25"/><stop offset=".68" stop-color="#6C4CB9" stop-opacity=".08"/><stop offset="1" stop-color="#6C4CB9" stop-opacity="0"/></radialGradient>
+  <linearGradient id="metal" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#F5F7FA"/><stop offset=".2" stop-color="#8B95A4"/><stop offset=".43" stop-color="#E7EBF2"/><stop offset=".65" stop-color="#626D7C"/><stop offset=".85" stop-color="#D5DAE2"/><stop offset="1" stop-color="#8993A1"/></linearGradient>
+  <linearGradient id="purple" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#DCCBFF"/><stop offset=".5" stop-color="#9B76F2"/><stop offset="1" stop-color="#6745BD"/></linearGradient>
+  <filter id="g"><feGaussianBlur stdDeviation="6" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+</defs>
+<circle cx="180" cy="180" r="166" fill="#0D1018" stroke="#313846" stroke-width="2"/>
+<circle cx="180" cy="180" r="152" fill="url(#field)"/>
+<circle cx="180" cy="180" r="128" fill="none" stroke="#A6B0BF" stroke-opacity=".2" stroke-dasharray="3 10"/>
+<g fill="none" stroke="url(#metal)" stroke-width="9" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M180 180C143 152 121 130 104 92M180 180C218 151 241 128 258 89M180 180C130 200 102 214 73 252M180 180C230 202 263 222 288 260"/>
+  <path d="M180 180C179 134 180 107 180 65M180 180C178 224 180 250 180 295"/>
+  <path d="M180 180C142 178 107 180 62 180M180 180C224 180 258 180 300 180"/>
+</g>
+<g fill="none" stroke="url(#purple)" stroke-width="3" stroke-linecap="round" opacity=".9">
+  <path d="M104 92l-20-11M104 92l2-24M258 89l20-13M258 89l-2-24M73 252l-26 3M73 252l-8 25M288 260l24 5M288 260l7 25"/>
+  <path d="M180 65l-14-20M180 65l15-20M180 295l-15 19M180 295l15 19M62 180l-20-14M62 180l-20 15M300 180l18-15M300 180l18 15"/>
+</g>
+<circle cx="180" cy="180" r="49" fill="#111722" stroke="url(#metal)" stroke-width="3"/>
+<circle cx="180" cy="180" r="38" fill="none" stroke="url(#purple)" stroke-width="2" stroke-dasharray="4 7"/>
+<circle cx="180" cy="180" r="17" fill="url(#purple)" filter="url(#g)"/>
+<circle cx="180" cy="180" r="5" fill="#FFFFFF"/>
+<g fill="#E9EDF3" stroke="#151A25" stroke-width="6"><circle cx="104" cy="92" r="13"/><circle cx="258" cy="89" r="13"/><circle cx="73" cy="252" r="13"/><circle cx="288" cy="260" r="13"/><circle cx="180" cy="65" r="12"/><circle cx="180" cy="295" r="12"/><circle cx="62" cy="180" r="12"/><circle cx="300" cy="180" r="12"/></g>
+<g fill="#A78AF5"><circle cx="104" cy="92" r="4"/><circle cx="258" cy="89" r="4"/><circle cx="73" cy="252" r="4"/><circle cx="288" cy="260" r="4"/></g>
+<circle cx="180" cy="180" r="6" fill="#F4F6F9"><animate attributeName="r" values="4;8;4" dur="2.7s" repeatCount="indefinite"/></circle>
+</svg>
