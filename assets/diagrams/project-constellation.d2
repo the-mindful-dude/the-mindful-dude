@@ -1,47 +1,16 @@
-# Project constellation — thematic links, not technical integration.
-vars: {
-  d2-config: {
-    animate-interval: 1300
-    animate-duration: 450
-    animate-progress-color: "#A78BFA"
-  }
-}
+# Engineering principles: five independent commitments, not a technical dependency graph.
 direction: right
 style: {
   fill: "#0C0E15"
   font-color: "#EDF0F5"
+  border-radius: 10
 }
-builder: "The Mindful Dude" {
-  shape: circle
-  style: { fill: "#191B29" stroke: "#E0E5ED" font-color: "#F2F3F8" }
+practice: {
+  label: "ENGINEERING PRACTICE"
+  style: { fill: "#121722" stroke: "#687486" font-color: "#E8EDF4" }
+  boundaries: { label: "CLEAR BOUNDARIES\nInterfaces own responsibilities" style: { fill: "#1A2330" stroke: "#AAB8C8" font-color: "#E8EDF4" } }
+  automation: { label: "INSPECTABLE AUTOMATION\nDecisions and actions are visible" style: { fill: "#1A2330" stroke: "#AAB8C8" font-color: "#E8EDF4" } }
+  durability: { label: "DURABLE STATE\nRetries and recovery are designed" style: { fill: "#1A2330" stroke: "#AAB8C8" font-color: "#E8EDF4" } }
+  interface: { label: "USEFUL INTERFACES\nComplex work remains understandable" style: { fill: "#1A2330" stroke: "#AAB8C8" font-color: "#E8EDF4" } }
+  evidence: { label: "EVIDENCE FIRST\nSeparate shipped from intended" style: { fill: "#1A2330" stroke: "#AAB8C8" font-color: "#E8EDF4" } }
 }
-neuron: Neuron {
-  label: "Composable runtime · graph execution · durability"
-  style: { fill: "#171622" stroke: "#A78BFA" font-color: "#EEE8FF" }
-}
-ox: OX {
-  label: "Research · evidence · human-reviewed social operations"
-  style: { fill: "#142126" stroke: "#7ACBC6" font-color: "#E2F3F0" }
-}
-simplify: simplify.dev {
-  label: "Reusable UI · blocks · logic · integrations · registry"
-  style: { fill: "#211B19" stroke: "#D89B77" font-color: "#F4E9E1" }
-}
-gus: Gus {
-  label: "AI-assisted Git planning · validation · approval"
-  style: { fill: "#201D18" stroke: "#D0A66D" font-color: "#F2EADB" }
-}
-lazarus: Lazarus {
-  label: "Interactive documentation · isolated command execution"
-  style: { fill: "#142025" stroke: "#78C4CF" font-color: "#E2F0F1" }
-}
-zero: ZERO {
-  label: "Mission-driven simulation platform specification"
-  style: { fill: "#211E18" stroke: "#D5A65E" font-color: "#F3EADB" }
-}
-builder -> neuron: runtime architecture { icon.style.animated: "1/s" }
-builder -> ox: agentic operations { icon.style.animated: "1/s" }
-builder -> simplify: developer experience { icon.style.animated: "1/s" }
-builder -> gus: engineering automation { icon.style.animated: "1/s" }
-builder -> lazarus: interactive learning { icon.style.animated: "1/s" }
-builder -> zero: simulation design { icon.style.animated: "1/s" }
