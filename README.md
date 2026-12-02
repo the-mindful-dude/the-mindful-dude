@@ -52,37 +52,43 @@ The projects below are independent explorations, not modules of one product. Eac
 
 ## Inside Neuron
 
-Neuron is the project that most directly explores my interest in runtime architecture.
+Neuron is a language-agnostic runtime for composing software from executable capabilities. The TypeScript SDK authors a typed **Assembly**; result references define its dependency graph; N.O.R.E. plans and operates the execution. Capability implementations remain separate from the runtime that hosts them.
 
-It is a language-agnostic runtime for composing and operating software from executable capabilities. An **Assembly** defines the capabilities in a system and the relationships between them. A **Capability** declares a contract. A **Capability Runtime** supplies the machinery that executes it. The runtime can schedule and connect those capabilities without needing to understand their business logic.
-
-That distinction is fundamental: composition describes what connects; capability implementations decide what the work means; runtime providers decide how the work is hosted.
-
-### A system, not a linear workflow
+The interesting part is what happens beyond a simple task sequence: independent branches can run concurrently, joins wait for the results they consume, conditions guard execution, and detached work can continue under its own lifecycle. Process workers and WebAssembly modules provide separate hosting boundaries.
 
 <p align="center">
-  <img src="./assets/neuron/runtime-theatre.svg" width="100%" alt="Neuron execution theatre: a TypeScript Assembly SDK excerpt defines typed capabilities; a graph fans out from a source into parallel risk and inventory branches, joins at a guarded fulfilment operation and detaches an audit child. Below, build and module resolution lead to the N.O.R.E. runtime, provider execution, persisted dispatch intents, CAS leases, signal and timer waits, recovery and at-least-once resumption." />
+  <img src="./assets/neuron/assembly-graph.svg" width="100%" alt="Neuron TypeScript Assembly authoring model: typed capability declarations produce a dependency graph with parallel fan-out, a guarded fan-in and a detached audit branch." />
 </p>
 
-The visual above brings several parts of Neuron together. It is a conceptual walkthrough of the documented execution model, not a claim that every example capability shown is shipped as a built-in.
+<p align="center">
+  <a href="./assets/diagrams/neuron-runtime.d2"><kbd>EDITABLE RUNTIME D2 ↗</kbd></a>
+  &nbsp;
+  <a href="https://github.com/neuron-runtime/neuron"><kbd>NEURON SOURCE ↗</kbd></a>
+</p>
 
-### Author an Assembly in TypeScript
+### From Assembly to a running system
 
-The TypeScript authoring surface is `@neuronruntime/sdk`. Its job is to describe the composition and produce the canonical Assembly manifest. YAML is also a first-class authoring surface; another language can participate by producing that same manifest.
+<p align="center">
+  <img src="./assets/neuron/runtime-theatre.svg" width="100%" alt="Neuron execution theatre showing the TypeScript Assembly SDK, derived graph execution, process and WASM capability hosting, N.O.R.E. scheduling, dispatch intents, leases, waits and recovery." />
+</p>
 
-The TypeScript SDK is the **Assembly authoring SDK**. It is distinct from a capability executor SDK. Neuron currently ships executor SDKs for Go and .NET; there is no TypeScript capability executor SDK.
+### Durability is an execution protocol
 
-An Assembly's identity—its name and version—belongs in `neuron.config.*`, not in the composition source. Result references express dependencies, so the compiler can derive the execution graph from the data that one capability needs from another.
+N.O.R.E. can persist state and dispatch intent, claim work with compare-and-swap leases, suspend on signals or timers, and recover unfinished execution after restart. Delivery is **at least once**: retries get a new attempt ID but retain the logical operation ID, so capability implementations can deduplicate side effects safely.
+
+<p align="center">
+  <img src="./assets/neuron/durable-lifecycle.svg" width="100%" alt="Neuron durable execution lifecycle: transactional state and dispatch intent, CAS lease claims, process or WASM execution, signal and timer waits, restart recovery and at-least-once redelivery with stable logical operation identity." />
+</p>
 
 <details>
-  <summary><strong>Open the TypeScript Assembly SDK walkthrough</strong></summary>
+  <summary><strong>Technical notes and TypeScript authoring example</strong></summary>
 
-  A typical project begins with `neuron.config.json`, an `assembly.ts` entry point and the SDK dependency. The assembly declares typed inputs and results, then composes capabilities by referencing the results they consume.
+  The Assembly authoring package is `@neuronruntime/sdk`. It produces the canonical Assembly manifest; YAML is another authoring surface. The TypeScript SDK is not a TypeScript capability executor—the currently shipped executor SDKs are Go and .NET.
 
   ```ts
   import { Assembly, Capability } from "@neuronruntime/sdk";
 
-  const order = Capability("order.source")
+  const source = Capability("order.source")
     .paramsSchema<{ id: string }>()
     .resultSchema<{ order: Order }>();
 
@@ -94,84 +100,35 @@ An Assembly's identity—its name and version—belongs in `neuron.config.*`, no
     .paramsSchema<{ order: Order }>()
     .resultSchema<{ reservationId: string }>();
 
-  const dispatch = Capability("fulfil.dispatch")
-    .paramsSchema<{ approved: boolean; reservationId: string }>();
-
   export default Assembly()
     .paramsSchema<{ id: string }>()
     .withParams((input) =>
-      order.withParams({ id: input.id })
-        .bind(risk.withParams({ order: order.result.order }))
-        .bind(stock.withParams({ order: order.result.order }))
-        .bind(dispatch.withParams({
-          approved: risk.result.approved,
-          reservationId: stock.result.reservationId
-        }), {
-          when: risk.result.approved.equals(true),
-          message: "Risk review did not approve the order"
-        })
+      source.withParams({ id: input.id })
+        .bind(risk.withParams({ order: source.result.order }))
+        .bind(stock.withParams({ order: source.result.order }))
     )
     .toManifest();
   ```
 
-  This is an illustrative composition excerpt: `Order` is an application-defined type and the capability names represent an example system. The important detail is the dependency shape. Risk and stock both consume the source result, so those branches can run concurrently. Fulfilment consumes both branch results, so it forms a fan-in join.
+  This is an illustrative composition excerpt, not a built-in order-processing feature. The shared source result makes risk and stock independent branches; a downstream capability consuming both results creates the join.
+
+  **Hosting:** process runtimes use the `neuron/capability-runtime-v1` gRPC protocol over Unix domain sockets. WASM runtimes use `wasm32-wasi` through wazero. N.O.R.E. manages worker lifecycle, cancellation, deadlines and restart.
+
+  **Durability modes:** `none` retains no execution history; `history` retains inspection history but does not resume unfinished work; `durable` persists transitions and dispatch intent transactionally and can restore unfinished work. Durable mode requires a transactional storage backend.
+
+  **Recovery semantics:** signal delivery IDs are idempotency keys. Reusing an ID with a different payload is rejected. A retry receives a new attempt ID while retaining the logical operation ID. This is at-least-once dispatch, not exactly-once external effects.
 
   <p>
-    <a href="https://github.com/neuron-runtime/neuron"><kbd>OPEN NEURON REPOSITORY</kbd></a>
+    <a href="https://github.com/neuron-runtime/neuron"><kbd>NEURON REPOSITORY</kbd></a>
+    &nbsp;
+    <a href="./assets/diagrams/neuron-runtime.d2"><kbd>EDITABLE D2 SOURCE</kbd></a>
   </p>
 </details>
 
-### What the runtime actually does
-
-An Assembly is more expressive than a sequence of tasks:
-
-- **Derived fan-out:** independent capabilities that reference the same result become parallel branches. No separate `Parallel()` helper is required.
-- **Fan-in joins:** a capability can consume results from multiple upstream capabilities. The runtime waits for the required inputs before scheduling the join.
-- **Conditional bindings:** a binding can carry a CEL condition and a diagnostic message. The compiler preserves the condition; the runtime evaluates it as part of execution.
-- **Detached execution:** a capability can use `execution.mode: "detach"`. It and its downstream scope become a separately tracked child execution that may outlive the parent. The parent does not wait for that child to finish.
-- **Timeouts and retries:** capability runtime configuration can bound an invocation and define fixed or exponential backoff. Runtime policy remains separate from the business input sent to a capability.
-
-The system therefore models relationships and execution semantics, not just a diagram that happens to run from left to right.
-
-### Capability hosting is a separate boundary
-
-Neuron keeps the logical capability independent from the process that executes it. The runtime resolves a declared capability-runtime artifact, verifies and installs it, then freezes its exact identity into the registered Assembly.
-
-There are two first-class external hosting boundaries:
-
-- **Process runtime:** long-lived worker processes use the `neuron/capability-runtime-v1` gRPC protocol over a Unix domain socket. N.O.R.E. owns worker startup, handshake, health checks, worker reuse, cancellation, deadlines, shutdown and restart.
-- **WebAssembly runtime:** `wasm32-wasi` modules run through the embedded wazero runtime. The JSON-over-stdio protocol keeps the module boundary language-neutral; each invocation receives a fresh module instance while compiled modules can be cached and reused.
-
-Neuron also provides in-process built-ins: `neuron:core:set`, `neuron:core:http`, `neuron:core:command` and `neuron:core:filesystem`. These are not generic escape hatches. The HTTP runtime applies address and redirect protections; command execution passes an executable and arguments separately rather than invoking a shell, confines the working directory and environment, and terminates the process group on cancellation; filesystem access is read-only and root-confined.
-
-The runtime boundary is a protocol and a lifecycle contract—not a commitment to one implementation language.
-
-### Durability is part of execution semantics
-
-N.O.R.E. distinguishes execution history from the ability to resume unfinished work. Its deployment-level durability policy has three modes:
-
-- **None:** no execution or event history is retained beyond live in-memory observation.
-- **History:** history is retained for inspection, but unfinished work is not resumed after restore. This is the default.
-- **Durable:** execution transitions and dispatch intent are persisted transactionally; unfinished work can be restored and resumed from its last committed state. This mode requires a transactional storage backend.
-
-The durable path is more than saving a snapshot. When work becomes ready, the engine records a dispatch intent. Consumers claim work through a compare-and-swap operation with an owner and lease expiry. The instance-scoped reconciler publishes ready work; failed publication leaves the intent discoverable for another pass.
-
-A capability may suspend on a **signal** or **timer** rather than complete. The wait, deadline and delivery metadata are persisted. A signal delivery has a caller-supplied `deliveryId` that acts as an idempotency key; replaying the same delivery does not create another transition, while reusing the identifier with a different payload is rejected. Durable instances poll due timers and deadlines and reconcile ready dispatch intents. On recovery, Neuron restores the pinned Assembly artifact, completed work, joins, detached executions and outstanding waits.
-
-A resumed or retried call receives a **new attempt ID** while retaining the **logical operation ID**. Capability implementations must deduplicate side effects using the logical operation ID together with the delivery ID—not the attempt ID. This is an **at-least-once dispatch guarantee**, not a promise of exactly-once external effects.
-
-Live state transitions are also observable: N.O.R.E. exposes WebSocket event streaming and an SSE alternative, with persisted event history used to reconcile gaps between live delivery and asynchronous persistence.
-
 <p align="center">
-  <a href="https://github.com/neuron-runtime/neuron"><kbd>NEURON REPOSITORY</kbd></a>
-  &nbsp;
-  <a href="./assets/diagrams/neuron-runtime.d2"><kbd>EDITABLE D2 SOURCE</kbd></a>
-</p>
-
-<p align="center">
-  <img src="./assets/neuron/mark.svg" width="106" alt="A profile-created Neuron mark: a central execution point with branching capability connections." />
+  <img src="./assets/neuron/mark.svg" width="92" alt="A profile-created Neuron mark inspired by connected capability execution; not an official organisation logo." />
   <br />
-  <sub>A complementary vector mark created for this profile, inspired by Neuron's connected capability model; it is not presented as a reproduction of the official organisation logo.</sub>
+  <sub>A complementary vector mark inspired by Neuron's connected capability model.</sub>
 </p>
 
 ## OX — agentic social operations
