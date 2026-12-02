@@ -1,12 +1,4 @@
-# Neuron: authored composition, a branched capability graph, and durable execution.
-# Edges carry animated D2 pulses; the SVG renderer can animate these without JavaScript.
-vars: {
-  d2-config: {
-    animate-interval: 1400
-    animate-duration: 420
-    animate-progress-color: "#A78BFA"
-  }
-}
+# Neuron execution model. Edges represent real dependencies and state transitions; no decorative animation.
 direction: right
 style: {
   fill: "#0B0D14"
@@ -15,87 +7,55 @@ style: {
   border-radius: 12
 }
 authoring: {
-  label: "AUTHORING SURFACES"
+  label: "AUTHORING"
   style: { fill: "#151923" stroke: "#758195" font-color: "#E7EAF0" }
-  typescript: {
-    label: "@neuronruntime/sdk\nTyped Assembly SDK"
-    style: { fill: "#171A28" stroke: "#A78BFA" font-color: "#EDE8FF" }
-  }
-  yaml: {
-    label: "YAML\nDeclarative manifest"
-    style: { fill: "#151E25" stroke: "#79BFC9" font-color: "#DDF1F3" }
-  }
-  future: {
-    label: "Other languages\nCanonical manifest output"
-    style: { fill: "#171A22" stroke: "#778392" font-color: "#D8DEE7" }
-  }
+  typescript: { label: "@neuronruntime/sdk\nTyped Assembly" style: { fill: "#171A28" stroke: "#A78BFA" font-color: "#EDE8FF" } }
+  yaml: { label: "YAML\nDeclarative manifest" style: { fill: "#151E25" stroke: "#79BFC9" font-color: "#DDF1F3" } }
 }
-manifest: {
-  label: "CANONICAL ASSEMBLY"
-  shape: cylinder
-  style: { fill: "#191A28" stroke: "#A78BFA" font-color: "#EEE9FF" }
-}
-toolchain: {
-  label: "BUILD & FREEZE"
-  style: { fill: "#111A20" stroke: "#75B8C4" font-color: "#E0F0F1" }
-  validate: { label: "Validate" }
-  compile: { label: "Source-agnostic compiler" }
-  resolve: { label: "Registry / semver resolver" }
-  verify: { label: "Verify + install immutable artifact" }
-  freeze: { label: "Freeze exact versions" }
-  validate -> compile: "canonical model" { icon.style.animated: "1/s" }
-  compile -> resolve: "runtime requirements" { icon.style.animated: "1/s" }
-  resolve -> verify: "selected package" { icon.style.animated: "1/s" }
-  verify -> freeze: "verified artifact" { icon.style.animated: "1/s" }
-}
+manifest: { label: "Canonical Assembly manifest" shape: cylinder style: { fill: "#191A28" stroke: "#A78BFA" font-color: "#EEE9FF" } }
 assembly: {
-  label: "ASSEMBLY GRAPH / DATA REFERENCES DEFINE DEPENDENCIES"
+  label: "DERIVED DEPENDENCY GRAPH"
   style: { fill: "#11151E" stroke: "#838D9E" font-color: "#E5E9F0" }
-  order: { label: "order.source\nTyped result" shape: circle style: { fill: "#1B202B" stroke: "#CFD6E1" font-color: "#EEF1F6" } }
-  risk: { label: "risk.review\nGuard expression" shape: circle style: { fill: "#211A31" stroke: "#A98AF5" font-color: "#EEE7FF" } }
-  stock: { label: "stock.reserve\nParallel branch" shape: circle style: { fill: "#142229" stroke: "#80C7D2" font-color: "#DDF1F2" } }
-  dispatch: { label: "fulfil.dispatch\nFan-in join" shape: circle style: { fill: "#211C2F" stroke: "#C0A9FF" font-color: "#F0E9FF" } }
-  detached: { label: "audit.record\nDetached child" shape: circle style: { fill: "#191725" stroke: "#967BD6" font-color: "#E4DCF7" } }
-  result: { label: "Assembly result" shape: circle style: { fill: "#15212A" stroke: "#93C7D0" font-color: "#E2F1F1" } }
-  order -> risk: "shared source / fan-out" { icon.style.animated: "1/s" }
-  order -> stock: "shared source / fan-out" { icon.style.animated: "1/s" }
-  risk -> dispatch: "guard: approved == true" { style.stroke: "#B69AFB" icon.style.animated: "1/s" }
-  stock -> dispatch: "joined input" { style.stroke: "#82CAD4" icon.style.animated: "1/s" }
-  dispatch -> detached: "execution.mode: detach" { style.stroke: "#A78BFA" icon.style.animated: "1/s" }
-  dispatch -> result: "wait for result" { icon.style.animated: "1/s" }
+  order: { label: "order.source\nTyped result" shape: rectangle style: { fill: "#1B202B" stroke: "#CFD6E1" font-color: "#EEF1F6" } }
+  risk: { label: "risk.review\nGuard expression" style: { fill: "#211A31" stroke: "#A98AF5" font-color: "#EEE7FF" } }
+  stock: { label: "stock.reserve\nParallel branch" style: { fill: "#142229" stroke: "#80C7D2" font-color: "#DDF1F2" } }
+  dispatch: { label: "fulfil.dispatch\nFan-in join" style: { fill: "#211C2F" stroke: "#C0A9FF" font-color: "#F0E9FF" } }
+  detached: { label: "audit.record\nDetached lifecycle" style: { fill: "#191725" stroke: "#967BD6" font-color: "#E4DCF7" } }
+  result: { label: "Assembly result" style: { fill: "#15212A" stroke: "#93C7D0" font-color: "#E2F1F1" } }
+  order -> risk: "shared source"
+  order -> stock: "shared source"
+  risk -> dispatch: "approved == true" { style.stroke: "#B69AFB" }
+  stock -> dispatch: "joined input" { style.stroke: "#82CAD4" }
+  dispatch -> result: "result reference"
+  dispatch -> detached: "detach mode" { style.stroke: "#A78BFA" }
 }
 runtime: {
-  label: "N.O.R.E. / PROJECT RUNTIME"
+  label: "N.O.R.E. RUNTIME"
   style: { fill: "#111720" stroke: "#B0BAC8" font-color: "#E7EBF1" }
   plan: { label: "Execution plan + scheduler" }
-  process: { label: "Process provider\nLong-lived gRPC workers" shape: cylinder }
-  wasm: { label: "WASM provider\nWASI + JSON stdio" shape: cylinder }
-  bus: { label: "Event bus\nWebSocket / SSE" shape: queue }
-  plan -> process: "lease worker" { icon.style.animated: "1/s" }
-  plan -> wasm: "instantiate module" { icon.style.animated: "1/s" }
-  plan -> bus: "state transitions" { icon.style.animated: "1/s" }
+  process: { label: "Process provider\ngRPC over UDS" shape: cylinder }
+  wasm: { label: "WASM provider\nwasm32-wasi / wazero" shape: cylinder }
+  events: { label: "Signals + timers\nWait / resume" shape: queue }
+  plan -> process: "claim worker"
+  plan -> wasm: "instantiate module"
+  plan -> events: "persist wait"
 }
 durability: {
-  label: "DURABLE EXECUTION / RECOVERY"
+  label: "DURABILITY / RECOVERY"
   style: { fill: "#141622" stroke: "#9B85E1" font-color: "#EDE7FB" }
   intent: { label: "Dispatch intent\nTransactional write" shape: cylinder }
-  lease: { label: "CAS claim\nOwner + lease expiry" }
-  wait: { label: "Suspend\nSignal / timer / deadline" }
-  delivery: { label: "Delivery ID\nIdempotency boundary" }
-  restore: { label: "Restart recovery\nPinned artifact + joins + waits" }
-  retry: { label: "Fresh attempt ID\nStable operation ID" }
-  intent -> lease: "claimable work" { icon.style.animated: "1/s" }
-  lease -> wait: "execution may suspend" { icon.style.animated: "1/s" }
-  wait -> delivery: "signal / timer arrives" { icon.style.animated: "1/s" }
-  delivery -> restore: "persisted delivery" { icon.style.animated: "1/s" }
-  restore -> retry: "re-dispatch at least once" { icon.style.animated: "1/s" }
+  lease: { label: "CAS lease\nFencing token" }
+  execute: { label: "Execute / suspend\nCheckpointed state" }
+  recover: { label: "Restart recovery\nAt-least-once dispatch" }
+  retry: { label: "New attempt ID\nStable operation ID" }
+  intent -> lease: "claimable work"
+  lease -> execute: "valid lease"
+  execute -> recover: "worker interruption"
+  recover -> retry: "resume unfinished work"
 }
-authoring.typescript -> manifest: "toManifest()" { icon.style.animated: "1/s" }
-authoring.yaml -> manifest: "loader" { icon.style.animated: "1/s" }
-authoring.future -> manifest: "same contract" { icon.style.animated: "1/s" }
-manifest -> toolchain.validate: "build" { icon.style.animated: "1/s" }
-toolchain.freeze -> assembly.order: "registered Assembly" { icon.style.animated: "1/s" }
-assembly.result -> runtime.plan: "run request" { icon.style.animated: "1/s" }
-runtime.plan -> durability.intent: "ready dispatch" { icon.style.animated: "1/s" }
-runtime.bus -> durability.intent: "persist state" { style.stroke: "#89C6D0" icon.style.animated: "1/s" }
-durability.retry -> runtime.plan: "resume" { style.stroke: "#B69AFB" icon.style.animated: "1/s" }
+authoring.typescript -> manifest: "toManifest()"
+authoring.yaml -> manifest: "loader"
+manifest -> assembly.order: "registered Assembly"
+assembly.result -> runtime.plan: "run request"
+runtime.plan -> durability.intent: "dispatch"
+durability.retry -> runtime.plan: "resume"
