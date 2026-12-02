@@ -1,6 +1,7 @@
 <picture>
-  <source media="(max-width: 720px)" srcset="./assets/hero-mobile.svg" />
+  <source media="(prefers-reduced-motion: reduce) and (max-width: 720px)" srcset="./assets/hero-mobile-static.svg" />
   <source media="(prefers-reduced-motion: reduce)" srcset="./assets/hero-static.svg" />
+  <source media="(max-width: 720px)" srcset="./assets/hero-mobile.svg" />
   <img src="./assets/hero-animated.svg" width="100%" alt="The Mindful Dude — independent software engineering across runtimes, agents, developer tools and interactive experiences." />
 </picture>
 
