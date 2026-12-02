@@ -17,7 +17,7 @@ The profile uses a custom silver/chrome visual system with project-specific colo
 
 ## Assets
 
-- `hero-animated.svg`, `hero-static.svg`, `hero-mobile.svg`: responsive identity mastheads with animated silver chrome and a reduced-motion alternative.
+- `hero-animated.svg`, `hero-static.svg`, `hero-mobile.svg`, `hero-mobile-static.svg`: responsive identity mastheads with animated silver chrome and a reduced-motion alternative.
 - `neuron/mark.svg`: a new profile illustration inspired by Neuron's capability-graph model. It is a complementary artwork, not a claim to reproduce the official organisation logo exactly.
 - `neuron/runtime-theatre.svg`: custom animated architecture and terminal visual: TypeScript Assembly authoring, derived fan-out/fan-in, guarded dispatch, detached execution, build/resolve/freeze, worker hosting, dispatch intent, leases, waits, delivery and recovery.
 - `diagrams/neuron-runtime.d2`: editable D2 source for the same conceptual topology, including animated connection pulses.
