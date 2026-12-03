@@ -265,7 +265,7 @@ The first reference experience in the specification is Building Escape: a small 
 **ZERO is currently an architecture and product specification, not a claim of a completed game, creator plugin or mission marketplace.** Its capability families and long-term ecosystem describe intended design scope; only the first reference slice is intended to validate the initial release.
 
 <p align="center">
-  <img src="./assets/zero/simulation-orbit.svg" width="100%" alt="ZERO Creator workspace concept showing the Building Escape simulation scene, player avatar, pursuer, objective HUD and separate runtime-owned systems and mission-owned configuration. It is an architecture specification, not proof of implementation." />
+  <img src="./assets/zero/runtime-architecture.svg" width="100%" alt="ZERO architecture showing Godot runtime-owned player, simulation, physics and AI systems separated from a versioned mission package and its declared capability configuration." />
 </p>
 
 <p>
