@@ -2,7 +2,7 @@
   <source media="(prefers-reduced-motion: reduce) and (max-width: 720px)" srcset="./assets/hero-mobile-static.svg" />
   <source media="(prefers-reduced-motion: reduce)" srcset="./assets/hero-static.svg" />
   <source media="(max-width: 720px)" srcset="./assets/hero-mobile.svg" />
-  <img src="./assets/hero-animated.svg" width="100%" alt="The Mindful Dude — independent software engineering across runtimes, agents, developer tools and interactive experiences." />
+  <img src="./assets/hero-animated.svg" width="100%" alt="The Mindful Dude - independent software engineering across runtimes, agents, developer tools and interactive experiences." />
 </picture>
 
 <p align="center">
@@ -29,7 +29,7 @@ I build software across the layers that make a product work: the runtime underne
 
 A recurring question runs through my projects: **how can a complicated system become easier to reason about without hiding the important parts?**
 
-That question leads me to explicit contracts, small and well-owned modules, observable execution, useful abstractions and interfaces that respect the work happening behind them. I am interested in software that can be inspected, composed, adapted and trusted—not simply made to look finished.
+That question leads me to explicit contracts, small and well-owned modules, observable execution, useful abstractions and interfaces that respect the work happening behind them. I am interested in software that can be inspected, composed, adapted and trusted-not simply made to look finished.
 
 I do not try to force every idea into one framework or product category. The problem should determine the shape of the system.
 
@@ -38,12 +38,12 @@ I do not try to force every idea into one framework or product category. The pro
 The projects below are independent explorations, not modules of one product. Each one approaches a different engineering problem.
 
 <p align="center">
-  <a href="https://github.com/neuron-runtime/neuron"><picture><source media="(max-width: 720px)" srcset="./assets/projects/mobile/neuron.svg" /><img src="./assets/projects/neuron.svg" width="48%" alt="Neuron — language-agnostic composable runtime with graph execution, pluggable capability runtimes and durable execution." /></picture></a>
-  <a href="https://github.com/the-mindful-dude/ox"><picture><source media="(max-width: 720px)" srcset="./assets/projects/mobile/ox.svg" /><img src="./assets/projects/ox.svg" width="48%" alt="OX — a policy-governed agentic operations platform for signals, automations, durable runs, tools and human oversight." /></picture></a>
-  <a href="https://github.com/the-mindful-dude/simplify"><picture><source media="(max-width: 720px)" srcset="./assets/projects/mobile/simplify.svg" /><img src="./assets/projects/simplify.svg" width="48%" alt="simplify.dev — registry-driven reusable software assets, from components and functional blocks to logic, integrations and templates." /></picture></a>
-  <a href="https://github.com/the-mindful-dude/gus"><picture><source media="(max-width: 720px)" srcset="./assets/projects/mobile/gus.svg" /><img src="./assets/projects/gus.svg" width="48%" alt="Gus — AI-assisted Git workflow planning with deterministic validation, approval and controlled repository operations." /></picture></a>
-  <a href="https://github.com/the-mindful-dude/lazarus-cloud"><picture><source media="(max-width: 720px)" srcset="./assets/projects/mobile/lazarus.svg" /><img src="./assets/projects/lazarus.svg" width="48%" alt="Lazarus — interactive documentation connected to isolated command execution and real, inspectable output." /></picture></a>
-  <a href="https://github.com/the-mindful-dude/zero"><picture><source media="(max-width: 720px)" srcset="./assets/projects/mobile/zero.svg" /><img src="./assets/projects/zero.svg" width="48%" alt="ZERO — a mission-driven simulation platform architecture built around reusable capabilities and offline-first play." /></picture></a>
+  <a href="https://github.com/neuron-runtime/neuron"><picture><source media="(max-width: 720px)" srcset="./assets/projects/mobile/neuron.svg" /><img src="./assets/projects/neuron.svg" width="48%" alt="Neuron - language-agnostic composable runtime with graph execution, pluggable capability runtimes and durable execution." /></picture></a>
+  <a href="https://github.com/the-mindful-dude/ox"><picture><source media="(max-width: 720px)" srcset="./assets/projects/mobile/ox.svg" /><img src="./assets/projects/ox.svg" width="48%" alt="OX - a policy-governed agentic operations platform for signals, automations, durable runs, tools and human oversight." /></picture></a>
+  <a href="https://github.com/the-mindful-dude/simplify"><picture><source media="(max-width: 720px)" srcset="./assets/projects/mobile/simplify.svg" /><img src="./assets/projects/simplify.svg" width="48%" alt="simplify.dev - registry-driven reusable software assets, from components and functional blocks to logic, integrations and templates." /></picture></a>
+  <a href="https://github.com/the-mindful-dude/gus"><picture><source media="(max-width: 720px)" srcset="./assets/projects/mobile/gus.svg" /><img src="./assets/projects/gus.svg" width="48%" alt="Gus - AI-assisted Git workflow planning with deterministic validation, approval and controlled repository operations." /></picture></a>
+  <a href="https://github.com/the-mindful-dude/lazarus-cloud"><picture><source media="(max-width: 720px)" srcset="./assets/projects/mobile/lazarus.svg" /><img src="./assets/projects/lazarus.svg" width="48%" alt="Lazarus - interactive documentation connected to isolated command execution and real, inspectable output." /></picture></a>
+  <a href="https://github.com/the-mindful-dude/zero"><picture><source media="(max-width: 720px)" srcset="./assets/projects/mobile/zero.svg" /><img src="./assets/projects/zero.svg" width="48%" alt="ZERO - a mission-driven simulation platform architecture built around reusable capabilities and offline-first play." /></picture></a>
 </p>
 
 <p align="center">
@@ -83,7 +83,7 @@ N.O.R.E. can persist state and dispatch intent, claim work with compare-and-swap
 <details>
   <summary><strong>Technical notes and TypeScript authoring example</strong></summary>
 
-  The Assembly authoring package is `@neuronruntime/sdk`. It produces the canonical Assembly manifest; YAML is another authoring surface. The TypeScript SDK is not a TypeScript capability executor—the currently shipped executor SDKs are Go and .NET.
+  The Assembly authoring package is `@neuronruntime/sdk`. It produces the canonical Assembly manifest; YAML is another authoring surface. The TypeScript SDK is not a TypeScript capability executor-the currently shipped executor SDKs are Go and .NET.
 
   ```ts
   import { Assembly, Capability } from "@neuronruntime/sdk";
@@ -126,14 +126,14 @@ N.O.R.E. can persist state and dispatch intent, claim work with compare-and-swap
 </details>
 
 <p align="center">
-  <img src="./assets/neuron/mark.svg" width="92" alt="A profile-created Neuron mark inspired by connected capability execution; not an official organisation logo." />
+  <img src="./assets/neuron/mark.svg" width="190" alt="A profile-created Neuron mark inspired by connected capability execution; not an official organisation logo." />
   <br />
   <sub>A complementary vector mark inspired by Neuron's connected capability model.</sub>
 </p>
 
-## OX — agentic operations for work that keeps moving
+## OX - agentic operations for work that keeps moving
 
-OX is a configurable platform for building, running and supervising AI-assisted operations. It connects signals, workspace context, decisions and permitted actions into durable workflows that can continue in the background—rather than stopping when a chat response is generated.
+OX is a configurable platform for building, running and supervising AI-assisted operations. It connects signals, workspace context, decisions and permitted actions into durable workflows that can continue in the background-rather than stopping when a chat response is generated.
 
 Social and brand operations are important use cases, but they are not the product boundary. The same platform model is intended to support research and competitor intelligence, service monitoring, recurring reporting, knowledge operations, customer and community workflows, and internal coordination.
 
@@ -159,19 +159,19 @@ The runtime and model gateway are replaceable adapters. OX retains authority ove
   <a href="https://github.com/the-mindful-dude/ox"><img src="https://img.shields.io/badge/EXPLORE_OX-7661B4?style=for-the-badge&amp;labelColor=242936" height="32" alt="EXPLORE OX" /></a>
 </p>
 
-## simplify.dev — reusable software, not just components
+## simplify.dev - reusable software, not just components
 
 simplify.dev is a registry-driven developer platform for discovering, installing, customizing and connecting substantial software building blocks.
 
 It deliberately goes beyond the usual component catalogue. The product vocabulary separates seven asset categories:
 
-- **UI Components** — accessible visual primitives with stable interfaces.
-- **Blocks** — functional compositions such as an agent chat, dashboard shell, navigation or form flow.
-- **Logic** — reusable behaviour and state management that does not depend on rendering.
-- **Integrations** — adapters for external services and infrastructure.
-- **Recipes** — configured combinations of existing assets.
-- **Templates** — application starting points assembled from reusable assets.
-- **Libraries** — versioned collections of related assets.
+- **UI Components** - accessible visual primitives with stable interfaces.
+- **Blocks** - functional compositions such as an agent chat, dashboard shell, navigation or form flow.
+- **Logic** - reusable behaviour and state management that does not depend on rendering.
+- **Integrations** - adapters for external services and infrastructure.
+- **Recipes** - configured combinations of existing assets.
+- **Templates** - application starting points assembled from reusable assets.
+- **Libraries** - versioned collections of related assets.
 
 An asset has its own identity, category, manifest, version and file mapping. A library groups assets without erasing their individual identities. Dependency direction is intentional: blocks may compose UI and logic; logic does not depend on React; integrations implement declared contracts instead of leaking provider details into core code.
 
@@ -181,15 +181,19 @@ The installation model offers three choices:
 - **Source:** copy versioned source into the project so the developer owns and edits it.
 - **Hybrid:** install source together with declared package dependencies. This is the preferred approach for many functional blocks and integrations.
 
-The initial ecosystem is TypeScript, React and Next.js, but the registry and manifest are designed to extend beyond that stack. GitHub is a source and collaboration system—not a permanent architectural dependency of the registry.
+The initial ecosystem is TypeScript, React and Next.js, but the registry and manifest are designed to extend beyond that stack. GitHub is a source and collaboration system-not a permanent architectural dependency of the registry.
 
 The project is in early development. The current work is establishing the registry, web/platform foundation, design system and package boundaries; the CLI and functional block packages still describe parts of their public surface as scaffolding. It should not be read as a production-ready component marketplace.
+
+<p align="center">
+  <img src="./assets/simplify-architecture.svg" width="100%" alt="simplify.dev registry architecture showing versioned assets, dependency resolution and package, source or hybrid installation across TypeScript, React and Next.js." />
+</p>
 
 <p>
   <a href="https://github.com/the-mindful-dude/simplify"><img src="https://img.shields.io/badge/EXPLORE_SIMPLIFY.DEV-7661B4?style=for-the-badge&amp;labelColor=242936" height="32" alt="EXPLORE SIMPLIFY.DEV" /></a>
 </p>
 
-## Gus — keep the AI out of the mutation path
+## Gus - keep the AI out of the mutation path
 
 Gus is an AI-assisted Git workflow tool. It is intentionally not a coding agent and not a replacement for a general-purpose agent harness.
 
@@ -209,6 +213,10 @@ The AI recommends; application logic decides whether the plan is valid and allow
 
 Gus has a working core and ongoing implementation work. Repository safety, edge cases, provider integration and broad verification remain active work; it is presented here as a focused engineering tool under development, not as an unattended production automation service.
 
+<p align="center">
+  <img src="./assets/gus-terminal.svg" width="100%" alt="Gus terminal session showing repository inspection, a dry-run workflow plan, approval policy and validated Git operations." />
+</p>
+
 <p>
   <a href="https://github.com/the-mindful-dude/gus"><img src="https://img.shields.io/badge/EXPLORE_GUS-7661B4?style=for-the-badge&amp;labelColor=242936" height="32" alt="EXPLORE GUS" /></a>
   &nbsp;
@@ -217,7 +225,7 @@ Gus has a working core and ongoing implementation work. Repository safety, edge 
   <a href="https://github.com/the-mindful-dude/gus/blob/main/TODO.md"><img src="https://img.shields.io/badge/IMPLEMENTATION_TRACKER-7661B4?style=for-the-badge&amp;labelColor=242936" height="32" alt="IMPLEMENTATION TRACKER" /></a>
 </p>
 
-## Lazarus — documentation that leads to real execution
+## Lazarus - documentation that leads to real execution
 
 Lazarus explores the boundary between reading about software and actually working with it.
 
@@ -232,13 +240,13 @@ The architecture is deliberately split:
 - Rootless Podman provides isolated execution environments. Every container, execution and network operation passes through a policy evaluator; execution containers do not receive an ingress route.
 - The system treats experiences, commands and output as untrusted. It is designed around least privilege, explicit policy decisions and genuine command output.
 
-Lazarus is early-stage. Its repository contains architecture, contracts, design decisions and implementation planning; the web workspace and control plane are still described as specified work rather than a completed, production product. The core idea is the important part: documentation remains the primary experience, while execution is contextual and persistent—not a chatbot with a terminal attached.
+Lazarus is early-stage. Its repository contains architecture, contracts, design decisions and implementation planning; the web workspace and control plane are still described as specified work rather than a completed, production product. The core idea is the important part: documentation remains the primary experience, while execution is contextual and persistent-not a chatbot with a terminal attached.
 
 <p>
   <a href="https://github.com/the-mindful-dude/lazarus-cloud"><img src="https://img.shields.io/badge/EXPLORE_LAZARUS-7661B4?style=for-the-badge&amp;labelColor=242936" height="32" alt="EXPLORE LAZARUS" /></a>
 </p>
 
-## ZERO — a mission defines an experience, not its own engine
+## ZERO - a mission defines an experience, not its own engine
 
 ZERO is a simulation-platform architecture: a reusable runtime provides the world, physics, character systems and simulation capabilities; a mission composes those capabilities into a particular experience.
 
@@ -257,7 +265,7 @@ The first reference experience in the specification is Building Escape: a small 
 **ZERO is currently an architecture and product specification, not a claim of a completed game, creator plugin or mission marketplace.** Its capability families and long-term ecosystem describe intended design scope; only the first reference slice is intended to validate the initial release.
 
 <p align="center">
-  <img src="./assets/zero/simulation-orbit.svg" width="100%" alt="ZERO Creator workspace concept showing the Building Escape simulation scene, player avatar, pursuer, objective HUD and separate runtime-owned systems and mission-owned configuration. It is an architecture specification, not proof of implementation." />
+  <img src="./assets/zero-architecture.svg" width="100%" alt="ZERO Creator workspace concept showing the Building Escape simulation scene, player avatar, pursuer, objective HUD and separate runtime-owned systems and mission-owned configuration. It is an architecture specification, not proof of implementation." />
 </p>
 
 <p>
@@ -284,7 +292,7 @@ Across these projects, I keep returning to a few principles.
 
 ### Boundaries should have consequences
 
-A boundary is useful when it prevents one part of a system from reaching into another part's responsibilities. It should be reflected in interfaces, dependency direction, data ownership and tests—not only in folder names.
+A boundary is useful when it prevents one part of a system from reaching into another part's responsibilities. It should be reflected in interfaces, dependency direction, data ownership and tests-not only in folder names.
 
 ### Automation should be inspectable
 
@@ -307,7 +315,11 @@ A diagram can explain an architecture, but it cannot prove that the architecture
 Not every project is a current focus. Jaguar is an earlier independent experiment in local-first development orchestration: a .NET platform with an Avalonia desktop surface, a visual node-based workflow editor, shared core logic, an API and a CLI. It explored AI-assisted planning and local execution before the newer projects took shape.
 
 <p align="center">
-  <a href="https://github.com/the-mindful-dude/Jaguar"><picture><source media="(max-width: 720px)" srcset="./assets/projects/mobile/jaguar.svg" /><img src="./assets/projects/jaguar.svg" width="62%" alt="Jaguar — an earlier local-first visual development orchestration experiment built with .NET and Avalonia." /></picture></a>
+  <img src="./assets/jaguar-architecture.svg" width="100%" alt="Jaguar architecture showing Avalonia desktop, CLI and ASP.NET Core API delegating to shared .NET orchestration, Gemini integration and local execution adapters." />
+</p>
+
+<p align="center">
+  <a href="https://github.com/the-mindful-dude/Jaguar"><picture><source media="(max-width: 720px)" srcset="./assets/projects/mobile/jaguar.svg" /><img src="./assets/projects/jaguar.svg" width="100%" alt="Jaguar - an earlier local-first visual development orchestration experiment built with .NET and Avalonia." /></picture></a>
 </p>
 
 <p align="center">
