@@ -1,4 +1,4 @@
-# Neuron execution model. Edges represent real dependencies and state transitions; no decorative animation.
+# Xiron execution model. Edges represent real dependencies and state transitions; no decorative animation.
 direction: right
 style: {
   fill: "#0B0D14"
@@ -9,7 +9,7 @@ style: {
 authoring: {
   label: "AUTHORING"
   style: { fill: "#151923" stroke: "#758195" font-color: "#E7EAF0" }
-  typescript: { label: "@neuronruntime/sdk\nTyped Assembly" style: { fill: "#171A28" stroke: "#A78BFA" font-color: "#EDE8FF" } }
+  typescript: { label: "@xiron/sdk\nTyped Assembly" style: { fill: "#171A28" stroke: "#A78BFA" font-color: "#EDE8FF" } }
   yaml: { label: "YAML\nDeclarative manifest" style: { fill: "#151E25" stroke: "#79BFC9" font-color: "#DDF1F3" } }
 }
 manifest: { label: "Canonical Assembly manifest" shape: cylinder style: { fill: "#191A28" stroke: "#A78BFA" font-color: "#EEE9FF" } }
@@ -30,7 +30,7 @@ assembly: {
   dispatch -> detached: "detach mode" { style.stroke: "#A78BFA" }
 }
 runtime: {
-  label: "N.O.R.E. RUNTIME"
+  label: "XIRON PROJECT RUNTIME"
   style: { fill: "#111720" stroke: "#B0BAC8" font-color: "#E7EBF1" }
   plan: { label: "Execution plan + scheduler" }
   process: { label: "Process provider\ngRPC over UDS" shape: cylinder }

@@ -8,7 +8,7 @@
 <p align="center">
   <a href="#selected-work"><img src="https://img.shields.io/badge/SELECTED_WORK_%E2%86%98-7661B4?style=for-the-badge&amp;labelColor=242936" height="32" alt="SELECTED WORK ↘" /></a>
   &nbsp;
-  <a href="#inside-neuron"><img src="https://img.shields.io/badge/NEURON_-_DEEP_DIVE-7661B4?style=for-the-badge&amp;labelColor=242936" height="32" alt="NEURON / DEEP DIVE" /></a>
+  <a href="#inside-xiron"><img src="https://img.shields.io/badge/XIRON_-_DEEP_DIVE-7661B4?style=for-the-badge&amp;labelColor=242936" height="32" alt="XIRON / DEEP DIVE" /></a>
   &nbsp;
   <a href="#engineering-practice"><img src="https://img.shields.io/badge/ENGINEERING_PRACTICE-7661B4?style=for-the-badge&amp;labelColor=242936" height="32" alt="ENGINEERING PRACTICE" /></a>
   &nbsp;
@@ -38,7 +38,7 @@ I do not try to force every idea into one framework or product category. The pro
 The projects below are independent explorations, not modules of one product. Each one approaches a different engineering problem.
 
 <p align="center">
-  <a href="https://github.com/neuron-runtime/neuron"><picture><source media="(max-width: 720px)" srcset="./assets/projects/mobile/neuron.svg" /><img src="./assets/projects/neuron.svg" width="48%" alt="Neuron - language-agnostic composable runtime with graph execution, pluggable capability runtimes and durable execution." /></picture></a>
+  <a href="https://github.com/xiron-runtime/xiron"><picture><source media="(max-width: 720px)" srcset="./assets/projects/mobile/xiron.svg" /><img src="./assets/projects/xiron.svg" width="48%" alt="Xiron - language-agnostic composable runtime with graph execution, pluggable capability runtimes and durable execution." /></picture></a>
   <a href="https://github.com/the-mindful-dude/ox"><picture><source media="(max-width: 720px)" srcset="./assets/projects/mobile/ox.svg" /><img src="./assets/projects/ox.svg" width="48%" alt="OX - a policy-governed agentic operations platform for signals, automations, durable runs, tools and human oversight." /></picture></a>
   <a href="https://github.com/the-mindful-dude/simplify"><picture><source media="(max-width: 720px)" srcset="./assets/projects/mobile/simplify.svg" /><img src="./assets/projects/simplify.svg" width="48%" alt="simplify.dev - registry-driven reusable software assets, from components and functional blocks to logic, integrations and templates." /></picture></a>
   <a href="https://github.com/the-mindful-dude/gus"><picture><source media="(max-width: 720px)" srcset="./assets/projects/mobile/gus.svg" /><img src="./assets/projects/gus.svg" width="48%" alt="Gus - AI-assisted Git workflow planning with deterministic validation, approval and controlled repository operations." /></picture></a>
@@ -50,43 +50,43 @@ The projects below are independent explorations, not modules of one product. Eac
   <sub>Each project has its own purpose, architecture and maturity. The repository documentation is the source of truth for implementation detail.</sub>
 </p>
 
-## Inside Neuron
+## Inside Xiron
 
-Neuron is a language-agnostic runtime for composing software from executable capabilities. The TypeScript SDK authors a typed **Assembly**; result references define its dependency graph; N.O.R.E. plans and operates the execution. Capability implementations remain separate from the runtime that hosts them.
+Xiron is an open-source framework for building and operating software systems from composable, executable capabilities. The TypeScript SDK, `@xiron/sdk`, authors a typed **Assembly**. Structured result references define its dependency graph, while the Xiron project runtime compiles and operates the composition. Capability contracts remain separate from the Executors that implement them and the runtime that hosts those implementations.
 
-The interesting part is what happens beyond a simple task sequence: independent branches can run concurrently, joins wait for the results they consume, conditions guard execution, and detached work can continue under its own lifecycle. Process workers and WebAssembly modules provide separate hosting boundaries.
+This model is broader than a linear task runner. Independent branches can execute concurrently, joins wait for the results they consume, conditions guard execution, and detached work can follow its own lifecycle. Process and WebAssembly execution provide distinct hosting boundaries.
 
 <p align="center">
-  <img src="./assets/neuron/assembly-graph.svg" width="100%" alt="Neuron TypeScript Assembly authoring model: typed capability declarations produce a dependency graph with parallel fan-out, a guarded fan-in and a detached audit branch." />
+  <img src="./assets/xiron/assembly-graph.svg" width="100%" alt="Xiron Assembly authoring in TypeScript beside its derived dependency graph, showing parallel branches, a guarded join and detached audit work." />
 </p>
 
 <p align="center">
-  <a href="./assets/diagrams/neuron-runtime.d2"><img src="https://img.shields.io/badge/EDITABLE_RUNTIME_D2_%E2%86%97-7661B4?style=for-the-badge&amp;labelColor=242936" height="32" alt="EDITABLE RUNTIME D2 ↗" /></a>
+  <a href="./assets/diagrams/xiron-runtime.d2"><img src="https://img.shields.io/badge/EDITABLE_EXECUTION_MODEL_%E2%86%97-7661B4?style=for-the-badge&amp;labelColor=242936" height="32" alt="EDITABLE EXECUTION MODEL" /></a>
   &nbsp;
-  <a href="https://github.com/neuron-runtime/neuron"><img src="https://img.shields.io/badge/NEURON_SOURCE_%E2%86%97-7661B4?style=for-the-badge&amp;labelColor=242936" height="32" alt="NEURON SOURCE ↗" /></a>
+  <a href="https://github.com/xiron-runtime/xiron"><img src="https://img.shields.io/badge/XIRON_SOURCE_%E2%86%97-7661B4?style=for-the-badge&amp;labelColor=242936" height="32" alt="XIRON SOURCE" /></a>
 </p>
 
 ### From Assembly to a running system
 
 <p align="center">
-  <img src="./assets/neuron/runtime-theatre.svg" width="100%" alt="Neuron runtime inspector showing a frozen Assembly manifest, N.O.R.E. scheduler state, separate process and WASM worker hosts, and concrete execution log entries." />
+  <img src="./assets/xiron/runtime-theatre.svg" width="100%" alt="Xiron project runtime inspector showing a frozen Assembly manifest, scheduler state, process and WebAssembly workers, and execution log entries." />
 </p>
 
 ### Durability is an execution protocol
 
-N.O.R.E. can persist state and dispatch intent, claim work with compare-and-swap leases, suspend on signals or timers, and recover unfinished execution after restart. Delivery is **at least once**: retries get a new attempt ID but retain the logical operation ID, so capability implementations can deduplicate side effects safely.
+The project runtime can persist state and dispatch intent, claim work with compare-and-swap leases, suspend on signals or timers, and recover unfinished execution after restart. Delivery is **at least once**: retries receive a new attempt ID while retaining the logical operation ID, so capability implementations can deduplicate side effects safely.
 
 <p align="center">
-  <img src="./assets/neuron/durable-lifecycle.svg" width="100%" alt="Neuron durability protocol: transactional dispatch intent, fenced lease claim, checkpointed execution or suspension, restart recovery and at-least-once retry with a new attempt ID and stable logical operation ID." />
+  <img src="./assets/xiron/durable-lifecycle.svg" width="100%" alt="Xiron durability protocol showing transactional dispatch intent, fenced lease claims, checkpointed execution or suspension, restart recovery and at-least-once retry with a new attempt ID and stable logical operation ID." />
 </p>
 
 <details>
   <summary><strong>Technical notes and TypeScript authoring example</strong></summary>
 
-  The Assembly authoring package is `@neuronruntime/sdk`. It produces the canonical Assembly manifest; YAML is another authoring surface. The TypeScript SDK is not a TypeScript capability executor-the currently shipped executor SDKs are Go and .NET.
+  The Assembly authoring package is `@xiron/sdk`. It produces the canonical Assembly manifest; YAML is another authoring surface. The TypeScript SDK defines Assemblies and does not execute capabilities. The currently shipped Executor SDKs are Go and .NET.
 
   ```ts
-  import { Assembly, Capability } from "@neuronruntime/sdk";
+  import { Assembly, Capability } from "@xiron/sdk";
 
   const source = Capability("order.source")
     .paramsSchema<{ id: string }>()
@@ -112,24 +112,30 @@ N.O.R.E. can persist state and dispatch intent, claim work with compare-and-swap
 
   This is an illustrative composition excerpt, not a built-in order-processing feature. The shared source result makes risk and stock independent branches; a downstream capability consuming both results creates the join.
 
-  **Hosting:** process runtimes use the `neuron/capability-runtime-v1` gRPC protocol over Unix domain sockets. WASM runtimes use `wasm32-wasi` through wazero. N.O.R.E. manages worker lifecycle, cancellation, deadlines and restart.
+  **Hosting:** the process runtime supports persistent gRPC over Unix domain sockets using `xiron/executor-v1`, as well as one-shot JSON using `xiron/executor-v1-json`. The Go SDK supports both transports; the .NET SDK implements the gRPC path. WebAssembly modules use `wasm32-wasi` through wazero.
 
   **Durability modes:** `none` retains no execution history; `history` retains inspection history but does not resume unfinished work; `durable` persists transitions and dispatch intent transactionally and can restore unfinished work. Durable mode requires a transactional storage backend.
 
   **Recovery semantics:** signal delivery IDs are idempotency keys. Reusing an ID with a different payload is rejected. A retry receives a new attempt ID while retaining the logical operation ID. This is at-least-once dispatch, not exactly-once external effects.
 
   <p>
-    <a href="https://github.com/neuron-runtime/neuron"><img src="https://img.shields.io/badge/NEURON_REPOSITORY-7661B4?style=for-the-badge&amp;labelColor=242936" height="32" alt="NEURON REPOSITORY" /></a>
+    <a href="https://github.com/xiron-runtime/xiron"><img src="https://img.shields.io/badge/XIRON_REPOSITORY-7661B4?style=for-the-badge&amp;labelColor=242936" height="32" alt="XIRON REPOSITORY" /></a>
     &nbsp;
-    <a href="./assets/diagrams/neuron-runtime.d2"><img src="https://img.shields.io/badge/EDITABLE_D2_SOURCE-7661B4?style=for-the-badge&amp;labelColor=242936" height="32" alt="EDITABLE D2 SOURCE" /></a>
+    <a href="./assets/diagrams/xiron-runtime.d2"><img src="https://img.shields.io/badge/EDITABLE_D2_SOURCE-7661B4?style=for-the-badge&amp;labelColor=242936" height="32" alt="EDITABLE D2 SOURCE" /></a>
   </p>
 </details>
 
 <p align="center">
-  <img src="./assets/neuron/mark.svg" width="190" alt="A profile-created Neuron mark inspired by connected capability execution; not an official organisation logo." />
+  <img src="./assets/xiron/mark.svg" width="190" alt="A profile-created Xiron project-runtime mark inspired by connected capability execution; not an official organization logo." />
   <br />
-  <sub>A complementary vector mark inspired by Neuron's connected capability model.</sub>
+  <sub>A complementary vector mark inspired by Xiron's composition and execution model.</sub>
 </p>
+
+### Xiron V1 model
+
+The V1 architecture work separates the logical **Capability** from the installable **Module**, its public typed **Exports**, and the executable **Executors** that implement those exports. The Executor Runtime is the hosting boundary, such as process or WebAssembly. This is a migration target, not a claim that the full V1 package and protocol contract is already shipped: the repository's [Modules and Executors design](https://github.com/xiron-runtime/xiron/blob/xiron/docs/MODULES.md) explicitly distinguishes the proposed contract from the legacy implementation still present during migration.
+
+**Documentation:** [Getting started](https://github.com/xiron-runtime/xiron/blob/xiron/docs/GETTING_STARTED.md) · [Architecture](https://github.com/xiron-runtime/xiron/blob/xiron/docs/ARCHITECTURE.md) · [Modules and Executors](https://github.com/xiron-runtime/xiron/blob/xiron/docs/MODULES.md) · [CLI reference](https://github.com/xiron-runtime/xiron/blob/xiron/application/README.md)
 
 ## OX - agentic operations for work that keeps moving
 
@@ -335,7 +341,7 @@ Not every project is a current focus. Jaguar is an earlier independent experimen
   &nbsp;
   <a href="https://x.com/TheMindfulDude1"><img src="https://img.shields.io/badge/X-7661B4?style=for-the-badge&amp;labelColor=242936" height="32" alt="X" /></a>
   &nbsp;
-  <a href="https://github.com/neuron-runtime"><img src="https://img.shields.io/badge/NEURON_RUNTIME-7661B4?style=for-the-badge&amp;labelColor=242936" height="32" alt="NEURON RUNTIME" /></a>
+  <a href="https://github.com/xiron-runtime"><img src="https://img.shields.io/badge/XIRON_RUNTIME-7661B4?style=for-the-badge&amp;labelColor=242936" height="32" alt="XIRON RUNTIME" /></a>
 </p>
 
 <p align="center">
